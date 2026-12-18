@@ -1,0 +1,44 @@
+name: YouTube upload (manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: Path of the mp4 in this repo
+        required: true
+        default: shorts/venice-rain-calm-01.mp4
+      title:
+        description: Video title
+        required: true
+        default: "API test - Rain in Old Masters"
+      privacy:
+        description: private, unlisted or public
+        required: true
+        default: private
+
+permissions:
+  contents: read
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Write metadata
+        env:
+          TITLE: ${{ inputs.title }}
+          PRIVACY: ${{ inputs.privacy }}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          json.dump({"title": os.environ["TITLE"], "privacy": os.environ["PRIVACY"],
+                     "description": "Rain in Old Masters", "category": "10"},
+                    open("meta.json", "w"))
+          PY
+      - name: Upload
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          VIDEO: ${{ inputs.video }}
+        run: python3 scripts/yt_upload.py "$VIDEO" meta.json
