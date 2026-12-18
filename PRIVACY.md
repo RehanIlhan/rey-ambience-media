@@ -10,6 +10,8 @@ Last updated: 18 December 2026
 
 **Sharing.** No data is sold or shared with third parties.
 
+**YouTube API Services.** This tool uses YouTube API Services; users are bound by the [YouTube Terms of Service](https://www.youtube.com/t/terms). See also our [Terms of Service](TERMS.md).
+
 **Google's policies.** This tool uses YouTube API Services. See the [YouTube Terms of Service](https://www.youtube.com/t/terms) and the [Google Privacy Policy](https://policies.google.com/privacy).
 
 **Revoking access.** The owner can remove this tool's access at any time from <https://myaccount.google.com/permissions>.

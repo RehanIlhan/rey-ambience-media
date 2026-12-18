@@ -1,4 +1,14 @@
-# rey-ambience-media
+# Rain in Old Masters — media & uploader
+
+Home of **Rain in Old Masters Uploader**, a private single-user tool that uploads the Rain in Old Masters channel's own videos to YouTube.
+
+**This tool uses YouTube API Services.** By using it you agree to the [YouTube Terms of Service](https://www.youtube.com/t/terms).
+
+- [Privacy Policy](PRIVACY.md)
+- [Terms of Service](TERMS.md)
+- Uploader source: [scripts/yt_upload.py](scripts/yt_upload.py)
+
+## Media
 
 Public hosting for finished ambience videos, so publishing tools can fetch them by URL.
 
