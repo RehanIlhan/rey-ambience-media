@@ -35,7 +35,7 @@ def font(name, size):
 
 
 # ---------------------------------------------------------------- inputs
-def fetch_painting(met_id, cache):
+def fetch_painting(met_id, cache, crop=None):
     path = os.path.join(cache, f"{met_id}.jpg")
     if not os.path.exists(path):
         meta = json.load(urllib.request.urlopen(
@@ -43,7 +43,11 @@ def fetch_painting(met_id, cache):
         if not meta.get("isPublicDomain"):
             sys.exit(f"{met_id} is not public domain")
         urllib.request.urlretrieve(meta["primaryImage"], path)
-    return cv2.cvtColor(cv2.imread(path), cv2.COLOR_BGR2RGB)
+    img = cv2.cvtColor(cv2.imread(path), cv2.COLOR_BGR2RGB)
+    if crop:  # [x0, y0, x1, y1] fractions: trims frames / colour targets
+        h, w = img.shape[:2]
+        img = img[int(crop[1] * h):int(crop[3] * h), int(crop[0] * w):int(crop[2] * w)].copy()
+    return img
 
 
 def depth_map(img, fake):
@@ -63,6 +67,12 @@ def depth_map(img, fake):
 def narrate(story, fake):
     """Return per scene: (audio float32 @SR, [(text, seconds), ...])."""
     out = []
+    if story.get("ambient"):
+        # no voice: each scene lasts its "dur"; its text is shown as captions
+        for s in story["scenes"]:
+            n = max(s["dur"] - LEAD - PAD, 0.5)
+            out.append((np.zeros(int(SR * n), np.float32), [(s["text"], n)]))
+        return out
     if fake:
         for s in story["scenes"]:
             segs = [(t.strip() + ".", 0.36 * len(t.split()))
@@ -209,11 +219,12 @@ def main():
     story = json.load(open(a.story))
     slug = story["slug"]
 
-    img = fetch_painting(story["met_id"], a.cache)
+    img = fetch_painting(story["met_id"], a.cache, story.get("crop"))
     print("depth...", flush=True)
     depth = depth_map(img, a.fake)
     print("voice...", flush=True)
     voice = narrate(story, a.fake)
+    ambient = bool(story.get("ambient"))
 
     # timeline
     starts, durs, t = [], [], 0.0
@@ -231,7 +242,11 @@ def main():
     for (audio, segs), st in zip(voice, starts):
         i0 = int((st + LEAD) * SR)
         narr[i0:i0 + len(audio)] += audio
-        caps += caption_chunks(segs, st + LEAD)
+        if ambient:  # whole line on screen for the scene; first one from frame 0
+            caps.append((st + (0.25 if st else 0.0), st + LEAD + len(audio) / SR + PAD - OV * 0.5,
+                         segs[0][0]))
+        else:
+            caps += caption_chunks(segs, st + LEAD)
     peak = np.abs(narr).max() or 1
     narr = narr / peak * 0.9
     narr_path = os.path.join(a.outdir, "narration.wav")
@@ -261,7 +276,7 @@ def main():
         w.writeframes((drone * 32767).astype("<i2").tobytes())
 
     # text layers
-    cap_font = font("DejaVuSans-Bold.ttf", 64)
+    cap_font = font("DejaVuSans-Bold.ttf", 76 if ambient else 64)
     cap_cache = {}
     series = text_layer([story["series"]], font("DejaVuSans.ttf", 34), 150,
                         fill=(235, 225, 205), stroke=3)
@@ -313,7 +328,7 @@ def main():
             if c0 <= T < c1:
                 if txt not in cap_cache:
                     lines = wrap(txt, cap_font, W - 160)
-                    cap_cache[txt] = text_layer(lines, cap_font, int(H * 0.70))
+                    cap_cache[txt] = text_layer(lines, cap_font, int(H * (0.62 if ambient else 0.70)))
                 over(cap_cache[txt])
                 break
         ff.stdin.write(np.clip(f, 0, 255).astype(np.uint8).tobytes())
@@ -326,10 +341,10 @@ def main():
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", video_path, "-i", narr_path,
                     "-i", rain_path, "-i", drone_path, "-filter_complex",
                     "[1:a]aresample=48000,volume=1.0[n];"
-                    "[2:a]aresample=48000,volume=0.35[r];"
-                    "[3:a]aresample=48000,volume=0.10[d];"
+                    f"[2:a]aresample=48000,volume={1.0 if ambient else 0.35}[r];"
+                    f"[3:a]aresample=48000,volume={0.06 if ambient else 0.10}[d];"
                     "[n][r][d]amix=inputs=3:normalize=0:duration=first,"
-                    "loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+                    f"loudnorm=I={-16 if ambient else -14}:TP=-1.5:LRA=11[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k",
                     "-movflags", "+faststart", "-shortest", out], check=True)
     for p in (video_path, narr_path, rain_path, drone_path):

@@ -1,0 +1,26 @@
+{
+  "slug": "venice-rain-v2",
+  "series": "RAIN IN OLD MASTERS",
+  "ambient": true,
+  "met_id": 438100,
+  "crop": [0.03, 0.05, 0.955, 0.93],
+  "title": "The Grand Canal, Venice",
+  "credit": "Canaletto, 1730s · The Met, CC0",
+  "rain_preset": "rain_calm",
+  "scenes": [
+    {"dur": 2.6, "cx": 0.45, "cy": 0.80, "h": 0.34, "zoom": [1.6, 1.12], "pan": [0.0, 0.0], "par": 0.02,
+     "text": "This is what Venice sounded like in 1730."},
+    {"dur": 3.2, "cx": 0.72, "cy": 0.78, "h": 0.40, "zoom": [1.0, 1.08], "pan": [-0.05, 0.0], "par": 0.02,
+     "text": "No cars. No engines. Just rain and oars."},
+    {"dur": 3.6, "cx": 0.20, "cy": 0.52, "h": 0.55, "zoom": [1.05, 1.0], "pan": [0.04, 0.0], "par": 0.022,
+     "text": "Canaletto sold views like this to rich English tourists."},
+    {"dur": 3.0, "cx": 0.50, "cy": 0.45, "h": 0.60, "zoom": [1.0, 1.06], "pan": [0.0, -0.03], "par": 0.018,
+     "text": "They were the postcards of the 1700s."},
+    {"dur": 3.8, "cx": 0.82, "cy": 0.48, "h": 0.42, "zoom": [1.0, 1.08], "pan": [0.0, 0.03], "par": 0.02,
+     "text": "The arcaded building on the right? It is still standing today."},
+    {"dur": 3.6, "cx": 0.55, "cy": 0.56, "h": 0.30, "zoom": [1.08, 1.0], "pan": [0.03, 0.0], "par": 0.015,
+     "text": "He may have used a camera obscura to get every window right."},
+    {"dur": 3.6, "type": "full", "zoom": [1.0, 1.05],
+     "text": "Close your eyes. The full hour of rain is on the channel."}
+  ]
+}

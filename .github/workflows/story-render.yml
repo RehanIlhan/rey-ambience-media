@@ -32,10 +32,11 @@ jobs:
         run: python scripts/story.py "$STORY" out/
       - name: Commit video
         run: |
-          mkdir -p stories/out
-          mv out/*.mp4 stories/out/
+          case "${{ inputs.story }}" in shorts/*) dest=shorts;; *) dest=stories/out;; esac
+          mkdir -p "$dest"
+          mv out/*.mp4 "$dest"/
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add stories/out
+          git add stories/out shorts
           git commit -m "Render $(basename "${{ inputs.story }}" .json)"
           for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 10; done
