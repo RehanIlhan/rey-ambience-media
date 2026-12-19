@@ -1,0 +1,66 @@
+name: Long rain video (render + YouTube upload)
+
+on:
+  workflow_dispatch:
+    inputs:
+      index:
+        description: Playlist index (ambience/playlist.json)
+        required: true
+        default: "0"
+      hours:
+        description: Length in hours
+        required: true
+        default: "1"
+      privacy:
+        description: private, unlisted or public
+        required: true
+        default: public
+
+permissions:
+  contents: write
+
+jobs:
+  long:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    concurrency: long-upload
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Packages
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-dejavu-core
+          pip install -q numpy scipy
+      - name: Render
+        run: python ambience/daily.py --media work --index "${{ inputs.index }}" --hours "${{ inputs.hours }}"
+      - name: Upload long video
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          PRIVACY: ${{ inputs.privacy }}
+        run: |
+          post=$(ls work/posts/*.json | head -1)
+          python3 - "$post" <<'PY'
+          import json, os, sys
+          p = json.load(open(sys.argv[1]))["youtube_long"]
+          json.dump({"title": p["title"], "description": p["description"], "tags": p["tags"],
+                     "category": "10", "made_for_kids": False, "privacy": os.environ["PRIVACY"]},
+                    open("meta.json", "w"))
+          PY
+          video=$(ls work/long/*.mp4 | head -1)
+          ls -la "$video"
+          python3 scripts/yt_upload.py "$video" meta.json | tee upload.txt
+      - name: Log
+        run: |
+          mkdir -p long-posts
+          slug=$(basename $(ls work/posts/*.json | head -1) .json)
+          cp work/posts/$slug.json long-posts/
+          echo "$(cat upload.txt)" > long-posts/$slug.url
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add long-posts
+          git commit -m "Long video $slug uploaded"
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push && break; sleep 10; done

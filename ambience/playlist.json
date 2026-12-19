@@ -1,0 +1,23 @@
+[
+  {"met": 438100, "place": "Venice", "year": "1730", "artist": "Canaletto", "work": "The Grand Canal, Venice, Looking South toward the Rialto Bridge", "preset": "rain_calm"},
+  {"met": 36531, "place": "Lake Biwa, Japan", "year": "1835", "artist": "Utagawa Hiroshige", "work": "Night Rain at Karasaki, from Eight Views of Ōmi", "preset": "rain_soft"},
+  {"met": 437310, "place": "Paris", "year": "1897", "artist": "Camille Pissarro", "work": "The Boulevard Montmartre on a Winter Morning", "preset": "rain_city"},
+  {"met": 436597, "place": "Venice", "year": "1760s", "artist": "Francesco Guardi", "work": "Piazza San Marco", "preset": "rain_calm"},
+  {"met": 36521, "place": "Shōno, Japan", "year": "1834", "artist": "Utagawa Hiroshige", "work": "Sudden Shower at Shōno, from Fifty-three Stations of the Tōkaidō", "preset": "rain_heavy"},
+  {"met": 437308, "place": "Rouen", "year": "1896", "artist": "Camille Pissarro", "work": "Morning, An Overcast Day, Rouen", "preset": "rain_calm"},
+  {"met": 441933, "place": "Copenhagen", "year": "1900", "artist": "Vilhelm Hammershøi", "work": "Moonlight, Strandgade 30", "preset": "rain_soft"},
+  {"met": 435839, "place": "Venice", "year": "1720s", "artist": "Canaletto", "work": "Piazza San Marco", "preset": "rain_city"},
+  {"met": 55433, "place": "Edo (Tokyo)", "year": "1857", "artist": "Utagawa Hiroshige", "work": "Sudden Shower over Shin-Ōhashi Bridge and Atake", "preset": "rain_heavy"},
+  {"met": 437312, "place": "Paris", "year": "1899", "artist": "Camille Pissarro", "work": "The Garden of the Tuileries on a Winter Afternoon", "preset": "rain_calm"},
+  {"met": 439343, "place": "Copenhagen", "year": "1846", "artist": "Johan Christian Dahl", "work": "Copenhagen Harbor by Moonlight", "preset": "rain_soft"},
+  {"met": 436599, "place": "Venice", "year": "1760s", "artist": "Francesco Guardi", "work": "The Grand Canal above the Rialto", "preset": "rain_calm"},
+  {"met": 36971, "place": "Tsuchiyama, Japan", "year": "1835", "artist": "Utagawa Hiroshige", "work": "Spring Rain at Tsuchiyama, from Fifty-three Stations of the Tōkaidō", "preset": "rain_soft"},
+  {"met": 437686, "place": "Moret, France", "year": "1891", "artist": "Alfred Sisley", "work": "Rue Eugène Moussoir at Moret: Winter", "preset": "rain_calm"},
+  {"met": 438644, "place": "Rome", "year": "1800", "artist": "Simon Denis", "work": "View on the Quirinal Hill, Rome", "preset": "rain_city"},
+  {"met": 435646, "place": "Pirna, Saxony", "year": "1755", "artist": "Bernardo Bellotto", "work": "Pirna: The Obertor from the South", "preset": "rain_calm"},
+  {"met": 57065, "place": "Azuma, Japan", "year": "1838", "artist": "Utagawa Hiroshige", "work": "Evening Rain in Azuma Wood", "preset": "rain_soft"},
+  {"met": 436600, "place": "Venice", "year": "1770s", "artist": "Francesco Guardi", "work": "Venice: The Dogana and Santa Maria della Salute", "preset": "rain_calm"},
+  {"met": 788905, "place": "Saxony", "year": "1834", "artist": "Carl Gustav Carus", "work": "Schloss Milkel in Moonlight", "preset": "rain_soft"},
+  {"met": 437192, "place": "Holland", "year": "1660", "artist": "Aert van der Neer", "work": "Sports on a Frozen River", "preset": "rain_calm"},
+  {"met": 438103, "place": "Venice", "year": "1730s", "artist": "Canaletto", "work": "Campo Sant'Angelo, Venice", "preset": "rain_city"}
+]
