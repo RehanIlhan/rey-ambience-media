@@ -1,12 +1,15 @@
 {
   "youtube": {
     "venice-rain-calm-01": "oQMQsyZVnkU",
-    "venice-rain-v2": "7xHqq3MNLDg (own API, public)"
+    "venice-rain-v2": "7xHqq3MNLDg (own API, public)",
+    "washington-crossing": "tdLdR8-uykk (own API, public)",
+    "death-of-socrates": "VwQNhEEDLrg (own API, public)"
   },
   "instagram": {
     "venice-rain-calm-01": "18122078645145020",
     "the-harvesters": "18139634725678670",
-    "washington-crossing": "unknown (call timed out 2026-12-19, verify)"
+    "washington-crossing": "17998386390067459",
+    "venice-rain-v2": "18086094569453591"
   },
   "tiktok": {
     "venice-rain-calm-01": "posted",
@@ -16,5 +19,8 @@
     "death-of-socrates": "scheduled 2026-12-21T16:30Z",
     "venice-rain-v2": "scheduled 2026-12-20T09:30Z"
   },
-  "queue_note": "YouTube now goes through our own API (yt-upload.yml, public works, 100 uploads/day). Shorts in hook format first."
+  "queue_note": "YouTube now goes through our own API (yt-upload.yml, public works, 100 uploads/day). Shorts in hook format first.",
+  "youtube_long": {
+    "000 venice canaletto": "rendering 2026-12-19 (long-upload.yml)"
+  }
 }
