@@ -15,6 +15,10 @@ on:
         description: private, unlisted or public
         required: true
         default: private
+      meta:
+        description: Optional metadata JSON in this repo (title/description/tags)
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -28,12 +32,15 @@ jobs:
         env:
           TITLE: ${{ inputs.title }}
           PRIVACY: ${{ inputs.privacy }}
+          META: ${{ inputs.meta }}
         run: |
           python3 - <<'PY'
           import json, os
-          json.dump({"title": os.environ["TITLE"], "privacy": os.environ["PRIVACY"],
-                     "description": "Rain in Old Masters", "category": "10"},
-                    open("meta.json", "w"))
+          m = {"title": os.environ["TITLE"], "description": "Rain in Old Masters", "category": "10"}
+          if os.environ.get("META"):
+              m.update(json.load(open(os.environ["META"])))
+          m["privacy"] = os.environ["PRIVACY"]
+          json.dump(m, open("meta.json", "w"))
           PY
       - name: Upload
         env:
