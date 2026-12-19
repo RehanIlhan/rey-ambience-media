@@ -1,0 +1,29 @@
+{
+  "slug": "aristotle-homer",
+  "series": "STORIES INSIDE THE OLD MASTERS",
+  "met_id": 437394,
+  "title": "Aristotle with a Bust of Homer",
+  "credit": "Rembrandt, 1653 · The Met, CC0",
+  "voice": "bm_george",
+  "lang": "b",
+  "speed": 0.95,
+  "rain_preset": "rain_calm",
+  "scenes": [
+    {"cx": 0.55, "cy": 0.32, "h": 0.32, "zoom": [1.12, 1.0], "pan": [0.0, 0.0], "par": 0.018,
+     "text": "In 1961, this face became the most expensive painting ever sold at auction."},
+    {"cx": 0.5, "cy": 0.45, "h": 0.7, "zoom": [1.0, 1.06], "pan": [0.0, -0.03], "par": 0.02,
+     "text": "Two point three million dollars. The Metropolitan Museum bought it in less than five minutes, and the next day crowds lined up just to see it."},
+    {"cx": 0.24, "cy": 0.52, "h": 0.38, "zoom": [1.0, 1.08], "pan": [0.03, 0.0], "par": 0.022,
+     "text": "The man is Aristotle, the greatest thinker of ancient Greece. His hand rests on the head of Homer, the blind poet who lived centuries before him."},
+    {"cx": 0.62, "cy": 0.6, "h": 0.4, "zoom": [1.05, 1.0], "pan": [0.0, 0.04], "par": 0.02,
+     "text": "Now follow the gold chain. At the end hangs a medal with the face of Alexander the Great. Aristotle was his teacher."},
+    {"cx": 0.66, "cy": 0.74, "h": 0.34, "zoom": [1.0, 1.07], "pan": [-0.04, 0.0], "par": 0.015,
+     "text": "One hand on poetry. One hand on power and money. Rembrandt makes him choose, and he cannot."},
+    {"cx": 0.55, "cy": 0.3, "h": 0.26, "zoom": [1.04, 1.1], "pan": [0.0, 0.0], "par": 0.018,
+     "text": "Look at his eyes. He is not looking at either of them. He is thinking."},
+    {"type": "full", "zoom": [1.0, 1.05],
+     "text": "Rembrandt painted this in 1653 for a Sicilian nobleman, Don Antonio Ruffo. That same year, Rembrandt himself was sinking into debt. Three years later, he was bankrupt."},
+    {"type": "full", "zoom": [1.05, 1.09],
+     "text": "A painting about the price of wisdom, by a man who could not afford his own house. Follow for more stories inside the old masters."}
+  ]
+}

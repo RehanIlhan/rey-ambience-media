@@ -1,0 +1,29 @@
+{
+  "slug": "the-harvesters",
+  "series": "STORIES INSIDE THE OLD MASTERS",
+  "met_id": 435809,
+  "title": "The Harvesters",
+  "credit": "Pieter Bruegel the Elder, 1565 · The Met, CC0",
+  "voice": "bm_george",
+  "lang": "b",
+  "speed": 0.95,
+  "rain_preset": "rain_soft",
+  "scenes": [
+    {"cx": 0.64, "cy": 0.82, "h": 0.3, "zoom": [1.12, 1.0], "pan": [0.0, 0.0], "par": 0.018,
+     "text": "Four hundred and sixty years ago, this man took a nap. We are still watching him."},
+    {"cx": 0.8, "cy": 0.78, "h": 0.36, "zoom": [1.0, 1.07], "pan": [0.0, -0.03], "par": 0.02,
+     "text": "It is noon, late summer, 1565. The harvesters stop for lunch under a pear tree: bread, porridge, cheese, and pears."},
+    {"cx": 0.2, "cy": 0.7, "h": 0.4, "zoom": [1.05, 1.0], "pan": [0.04, 0.0], "par": 0.022,
+     "text": "Behind them, the work goes on. Men cutting the wheat. A woman carrying the sheaves."},
+    {"cx": 0.35, "cy": 0.32, "h": 0.36, "zoom": [1.0, 1.08], "pan": [0.0, 0.03], "par": 0.02,
+     "text": "And then the world opens up. Villages, a church, a harbor, ships, all the way to the sea."},
+    {"cx": 0.32, "cy": 0.6, "h": 0.32, "zoom": [1.0, 1.06], "pan": [-0.05, 0.0], "par": 0.015,
+     "text": "Bruegel did not paint kings or saints here. He painted tired people and the heat of a long day."},
+    {"cx": 0.85, "cy": 0.7, "h": 0.52, "zoom": [1.06, 1.0], "pan": [-0.03, 0.0], "par": 0.02,
+     "text": "It was one of six paintings of the seasons, made for a rich merchant in Antwerp, Nicolaes Jongelinck."},
+    {"type": "full", "zoom": [1.0, 1.05],
+     "text": "One of the six has been lost. Of the five that survive, this is the only one outside Europe."},
+    {"type": "full", "zoom": [1.05, 1.09],
+     "text": "The most ordinary moment of the day, painted like it mattered forever. Follow for more stories inside the old masters."}
+  ]
+}

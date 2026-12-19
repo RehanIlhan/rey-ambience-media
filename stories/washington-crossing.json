@@ -1,0 +1,29 @@
+{
+  "slug": "washington-crossing",
+  "series": "STORIES INSIDE THE OLD MASTERS",
+  "met_id": 11417,
+  "title": "Washington Crossing the Delaware",
+  "credit": "Emanuel Leutze, 1851 · The Met, CC0",
+  "voice": "bm_george",
+  "lang": "b",
+  "speed": 0.95,
+  "rain_preset": "rain_calm",
+  "scenes": [
+    {"cx": 0.42, "cy": 0.36, "h": 0.42, "zoom": [1.12, 1.0], "pan": [0.0, 0.0], "par": 0.018,
+     "text": "This is the most famous American painting ever made. Almost everything in it is wrong."},
+    {"cx": 0.45, "cy": 0.55, "h": 0.6, "zoom": [1.0, 1.07], "pan": [0.0, -0.03], "par": 0.02,
+     "text": "Christmas night, 1776. The American army is losing the war. Washington crosses the icy Delaware River to attack the enemy camp at Trenton by surprise."},
+    {"cx": 0.58, "cy": 0.24, "h": 0.36, "zoom": [1.0, 1.08], "pan": [0.0, 0.03], "par": 0.02,
+     "text": "But look at the flag. The Stars and Stripes did not exist yet. It was adopted half a year later."},
+    {"cx": 0.30, "cy": 0.58, "h": 0.5, "zoom": [1.05, 1.0], "pan": [0.04, 0.0], "par": 0.022,
+     "text": "The real crossing happened in the dark, in sleet and snow, in much bigger boats. And no sane man stands up in a small boat full of ice."},
+    {"cx": 0.40, "cy": 0.86, "h": 0.3, "zoom": [1.0, 1.06], "pan": [-0.05, 0.0], "par": 0.015,
+     "text": "It was not even painted in America. Leutze painted it in Düsseldorf, Germany, using American tourists and art students as models."},
+    {"cx": 0.82, "cy": 0.45, "h": 0.42, "zoom": [1.06, 1.0], "pan": [-0.03, 0.0], "par": 0.02,
+     "text": "Europe's revolutions of 1848 had just failed. Leutze wanted to show the people of Germany that a revolution could still win."},
+    {"type": "full", "zoom": [1.0, 1.05],
+     "text": "His first version was damaged in a studio fire, repaired, and sent to a museum in Bremen. In 1942, it was destroyed in a bombing raid. The copy you are looking at is the one that survived."},
+    {"type": "full", "zoom": [1.05, 1.09],
+     "text": "The surprise attack worked. The painting is not history. It is hope. Follow for more stories inside the old masters."}
+  ]
+}
