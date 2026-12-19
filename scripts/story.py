@@ -99,7 +99,7 @@ class Frames:
         r = np.sqrt((self.u * 1.0) ** 2 + (self.v * 0.75) ** 2)
         self.vig = np.clip(1.15 - 1.1 * r ** 1.6, 0.35, 1.0)[..., None].astype(np.float32)
         rng = np.random.default_rng(7)
-        self.grain = [rng.normal(0, 5, (H, W, 1)).astype(np.float32) for _ in range(6)]
+        self.grain = [rng.normal(0, 2.5, (H, W, 1)).astype(np.float32) for _ in range(6)]
         # letterboxed "full" layout
         fw = W
         fh = int(self.IH * fw / self.IW)
@@ -276,7 +276,8 @@ def main():
     video_path = os.path.join(a.outdir, "video.mp4")
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo",
                            "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-                           "-c:v", "libx264", "-preset", "medium", "-crf", "19",
+                           "-c:v", "libx264", "-preset", "medium", "-crf", "21",
+                           "-maxrate", "4M", "-bufsize", "8M",
                            "-pix_fmt", "yuv420p", video_path], stdin=subprocess.PIPE)
     scenes = story["scenes"]
     first_full = next((i for i, s in enumerate(scenes) if s.get("type") == "full"), None)
