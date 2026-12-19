@@ -1,6 +1,7 @@
 {
   "youtube": {
-    "venice-rain-calm-01": "oQMQsyZVnkU"
+    "venice-rain-calm-01": "oQMQsyZVnkU",
+    "venice-rain-v2": "7xHqq3MNLDg (own API, public)"
   },
   "instagram": {
     "venice-rain-calm-01": "18122078645145020",
@@ -15,5 +16,5 @@
     "death-of-socrates": "scheduled 2026-12-21T16:30Z",
     "venice-rain-v2": "scheduled 2026-12-20T09:30Z"
   },
-  "queue_note": "Shorts in the v2 format (shorts/src/*.json, ambient hook mode) go first on YouTube and Instagram. Next YouTube: venice-rain-v2."
+  "queue_note": "YouTube now goes through our own API (yt-upload.yml, public works, 100 uploads/day). Shorts in hook format first."
 }
