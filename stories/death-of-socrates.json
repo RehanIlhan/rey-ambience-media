@@ -12,7 +12,7 @@
     {"cx": 0.53, "cy": 0.45, "h": 0.36, "zoom": [1.12, 1.0], "pan": [0.0, 0.0], "par": 0.018,
      "text": "This man has about ten minutes left to live. And he is still talking."},
     {"cx": 0.66, "cy": 0.40, "h": 0.42, "zoom": [1.0, 1.08], "pan": [0.0, -0.04], "par": 0.02,
-     "text": "Athens, three ninety nine B.C. Socrates, seventy years old, has been sentenced to death for impiety, and for corrupting the city's youth. The sentence is a cup of hemlock."},
+     "text": "Athens, 399 BC. Socrates, seventy years old, has been sentenced to death for impiety, and for corrupting the city's youth. The sentence is a cup of hemlock."},
     {"cx": 0.74, "cy": 0.60, "h": 0.52, "zoom": [1.04, 1.0], "pan": [-0.05, 0.0], "par": 0.02,
      "text": "His friend Crito had arranged an escape. Socrates refused. He had lived by the laws of Athens, he said, and he would die by them."},
     {"cx": 0.22, "cy": 0.62, "h": 0.52, "zoom": [1.0, 1.07], "pan": [0.03, 0.0], "par": 0.022,
@@ -22,7 +22,7 @@
     {"cx": 0.40, "cy": 0.52, "h": 0.55, "zoom": [1.06, 1.0], "pan": [0.0, 0.03], "par": 0.02,
      "text": "Even the man handing him the poison cannot bear to look."},
     {"type": "full", "zoom": [1.0, 1.05],
-     "text": "Jacques-Louis David painted this in seventeen eighty seven. Two years later, France had its own revolution. The man who commissioned it, Charles-Michel Trudaine, was sent to the guillotine in seventeen ninety four. And David himself had voted for the execution of the king."},
+     "text": "Jacques-Louis David painted this in 1787. Two years later, France had its own revolution. The man who commissioned it, Charles-Michel Trudaine, was sent to the guillotine in 1794. And David himself had voted for the execution of the king."},
     {"type": "full", "zoom": [1.05, 1.09],
      "text": "Some paintings are about death. This one is about what you refuse to give up. Follow for more stories inside the old masters."}
   ]
