@@ -267,7 +267,10 @@ def main():
                         fill=(235, 225, 205), stroke=3)
     fw_h = int(img.shape[0] * W / img.shape[1])
     top = (H - fw_h) // 2 - 60
-    title = text_layer([story["title"]], font("DejaVuSerif-Bold.ttf", 66), top - 210,
+    tsize = 66
+    while tsize > 36 and font("DejaVuSerif-Bold.ttf", tsize).getlength(story["title"]) > W - 120:
+        tsize -= 2
+    title = text_layer([story["title"]], font("DejaVuSerif-Bold.ttf", tsize), top - 210,
                        fill=(240, 230, 210), stroke=4)
     credit = text_layer([story["credit"]], font("DejaVuSerif.ttf", 36), top - 115,
                         fill=(210, 200, 180), stroke=3)
