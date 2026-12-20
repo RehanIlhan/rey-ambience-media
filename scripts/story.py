@@ -259,7 +259,7 @@ def main():
     # bed: procedural rain + low drone
     rain_path = os.path.join(a.outdir, "rain.wav")
     subprocess.run([sys.executable, os.path.join(HERE, "soundscape.py"), rain_path,
-                    "--seconds", f"{total + 1:.2f}", "--seed", "11",
+                    "--seconds", str(int(total) + 2), "--seed", "11",
                     "--preset", story.get("rain_preset", "rain_calm")], check=True)
     dsr = 44100
     tt = np.arange(int((total + 1) * dsr)) / dsr
