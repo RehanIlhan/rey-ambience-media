@@ -1,0 +1,27 @@
+{
+  "slug": "lavoisier",
+  "series": "STORIES INSIDE THE OLD MASTERS",
+  "met_id": 436106,
+  "title": "Antoine Laurent Lavoisier and Marie Anne Lavoisier",
+  "credit": "Jacques-Louis David, 1788 · The Met, CC0",
+  "voice": "bm_george",
+  "lang": "b",
+  "speed": 0.95,
+  "rain_preset": "rain_calm",
+  "scenes": [
+    {"cx": 0.55, "cy": 0.40, "h": 0.30, "zoom": [1.12, 1.0], "pan": [0.0, 0.0], "par": 0.018,
+     "text": "Scientists scanned this painting, and found a different picture hidden underneath."},
+    {"cx": 0.55, "cy": 0.48, "h": 0.58, "zoom": [1.0, 1.06], "pan": [0.0, -0.03], "par": 0.02,
+     "text": "Paris, 1788. Antoine Lavoisier, the father of modern chemistry, and his wife, Marie-Anne."},
+    {"cx": 0.85, "cy": 0.50, "h": 0.40, "zoom": [1.0, 1.08], "pan": [-0.04, 0.0], "par": 0.02,
+     "text": "Glass flasks, a gas gauge, papers on the table. Two scientists at work."},
+    {"cx": 0.48, "cy": 0.37, "h": 0.30, "zoom": [1.05, 1.0], "pan": [0.03, 0.0], "par": 0.022,
+     "text": "Marie-Anne took drawing lessons from the painter himself, Jacques-Louis David. She drew the plates for her husband's famous chemistry book."},
+    {"cx": 0.52, "cy": 0.42, "h": 0.55, "zoom": [1.0, 1.07], "pan": [0.0, 0.03], "par": 0.02,
+     "text": "But under the paint, she wore a large, decorated hat, and the scientific instruments were not there. At first, they were painted as a rich, fashionable couple."},
+    {"type": "full", "zoom": [1.0, 1.05],
+     "text": "Lavoisier was also a tax collector for the king. In 1789, the revolution began, and the painting was kept out of that year's exhibition."},
+    {"type": "full", "zoom": [1.05, 1.09],
+     "text": "In 1794, Lavoisier was sent to the guillotine. A friend said: it took only an instant to cut off that head, and a hundred years may not produce another like it. Follow for more stories inside the old masters."}
+  ]
+}

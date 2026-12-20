@@ -1,0 +1,26 @@
+{
+  "slug": "karasaki-night-rain",
+  "series": "RAIN IN OLD MASTERS",
+  "ambient": true,
+  "met_id": 36531,
+  "crop": [0.01, 0.01, 0.99, 0.985],
+  "title": "Night Rain at Karasaki",
+  "credit": "Utagawa Hiroshige, ca. 1835 · The Met, CC0",
+  "rain_preset": "rain_soft",
+  "scenes": [
+    {"dur": 2.6, "cx": 0.55, "cy": 0.35, "h": 0.45, "zoom": [1.6, 1.12], "pan": [0.0, 0.0], "par": 0.02,
+     "text": "Every line of this rain was carved by hand."},
+    {"dur": 3.2, "cx": 0.60, "cy": 0.38, "h": 0.62, "zoom": [1.0, 1.07], "pan": [0.0, -0.03], "par": 0.02,
+     "text": "Night rain over the great pine of Karasaki, Japan, around 1835."},
+    {"dur": 3.2, "cx": 0.72, "cy": 0.82, "h": 0.32, "zoom": [1.0, 1.08], "pan": [-0.05, 0.0], "par": 0.018,
+     "text": "No lamps. No voices. Only rain on Lake Biwa."},
+    {"dur": 3.4, "cx": 0.30, "cy": 0.78, "h": 0.38, "zoom": [1.05, 1.0], "pan": [0.04, 0.0], "par": 0.02,
+     "text": "A print like this cost about the price of a bowl of noodles."},
+    {"dur": 3.4, "cx": 0.50, "cy": 0.55, "h": 0.38, "zoom": [1.0, 1.08], "pan": [0.0, 0.03], "par": 0.02,
+     "text": "Hundreds of copies came from the same wooden blocks."},
+    {"dur": 3.6, "cx": 0.88, "cy": 0.50, "h": 0.45, "zoom": [1.08, 1.0], "pan": [-0.03, 0.0], "par": 0.015,
+     "text": "Decades later, Van Gogh copied Hiroshige's prints by hand."},
+    {"dur": 3.6, "type": "full", "zoom": [1.0, 1.05],
+     "text": "Close your eyes. The full hour of this rain is on the channel."}
+  ]
+}
