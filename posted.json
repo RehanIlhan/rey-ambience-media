@@ -25,9 +25,10 @@
   },
   "queue_note": "YouTube now goes through our own API (yt-upload.yml, public works, 100 uploads/day). Shorts in hook format first.",
   "youtube_long": {
-    "0 venice canaletto": "Y9x8ow--aYU (public, 1h)",
-    "1 karasaki hiroshige": "-lMCgC0lMOE (public, 1h)",
-    "2 paris pissarro": "a_nktkS6nmQ (public, 1h)"
+    "0 venice canaletto": "Y9x8ow--aYU FAILED: 'Video too long' (channel not phone-verified, 15 min limit)",
+    "1 karasaki hiroshige": "-lMCgC0lMOE FAILED: 'Video too long'",
+    "2 paris pissarro": "a_nktkS6nmQ FAILED: 'Video too long'"
   },
-  "pending": "lavoisier story re-rendering (soundscape rounding fix); post to YouTube/IG/TikTok when ready"
+  "pending": "lavoisier story re-rendering (soundscape rounding fix); post to YouTube/IG/TikTok when ready",
+  "youtube_long_status": "PAUSED until Rey phone-verifies the Rain channel (youtube.com/verify). Then re-upload index 0,1,2 and continue."
 }
