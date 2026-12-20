@@ -1,0 +1,119 @@
+{
+ "rain": {
+  "found": 18,
+  "candidates": [
+   {
+    "title": "File:Falling Rain SFX 1 2016-11-19.oga",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Falling_Rain_SFX_1_2016-11-19.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 64799693,
+    "mime": "application/ogg",
+    "license": "CC BY 3.0",
+    "artist": "valvalion",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFalling_Rain_SFX_1_2016-11-19.oga",
+    "duration_s": 4334,
+    "channels": 2,
+    "sample_rate": 44100,
+    "audio": {
+     "centroid_hz": 2097,
+     "band_energy": {
+      "0-150": 0.012,
+      "150-500": 0.152,
+      "500-2000": 0.599,
+      "2000-6000": 0.143,
+      "6000-22050": 0.095
+     },
+     "flatness": 0.0224,
+     "level_spread_db": 4.1,
+     "onsets_per_sec": 0.38,
+     "stereo_corr": -0.01,
+     "lufs": -37.0
+    },
+    "preview": "research/commons/preview/rain-1.mp3"
+   },
+   {
+    "title": "File:Rain delay (Gravity Sound).wav",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Rain_delay_%28Gravity_Sound%29.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 64175412,
+    "mime": "audio/wav",
+    "license": "CC BY 4.0",
+    "artist": "Gravity Sound",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARain_delay_%28Gravity_Sound%29.wav",
+    "duration_s": 243,
+    "channels": 2,
+    "sample_rate": 44100,
+    "audio": {
+     "centroid_hz": 253,
+     "band_energy": {
+      "0-150": 0.708,
+      "150-500": 0.194,
+      "500-2000": 0.07,
+      "2000-6000": 0.024,
+      "6000-22050": 0.004
+     },
+     "flatness": 0.002,
+     "level_spread_db": 10.1,
+     "onsets_per_sec": 1.03,
+     "stereo_corr": 0.924,
+     "lufs": -11.8
+    },
+    "preview": "research/commons/preview/rain-2.mp3"
+   },
+   {
+    "title": "File:Rain against the window.ogg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Rain_against_the_window.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 1208332,
+    "mime": "application/ogg",
+    "license": "Public domain",
+    "artist": "cori",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARain_against_the_window.ogg",
+    "duration_s": 82,
+    "channels": 0,
+    "sample_rate": 0,
+    "audio": {
+     "centroid_hz": 407,
+     "band_energy": {
+      "0-150": 0.576,
+      "150-500": 0.198,
+      "500-2000": 0.189,
+      "2000-6000": 0.034,
+      "6000-22050": 0.004
+     },
+     "flatness": 0.0043,
+     "level_spread_db": 12.0,
+     "onsets_per_sec": 0.42,
+     "stereo_corr": 1.0,
+     "lufs": -33.3
+    },
+    "preview": "research/commons/preview/rain-3.mp3"
+   }
+  ]
+ },
+ "storm": {
+  "found": 42,
+  "candidates": []
+ },
+ "stream": {
+  "found": 45,
+  "candidates": []
+ },
+ "water": {
+  "found": 0,
+  "candidates": []
+ },
+ "fire": {
+  "found": 0,
+  "candidates": []
+ },
+ "birds": {
+  "found": 0,
+  "candidates": []
+ },
+ "waves": {
+  "found": 0,
+  "candidates": []
+ },
+ "wind": {
+  "found": 0,
+  "candidates": []
+ }
+}
