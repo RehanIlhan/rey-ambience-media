@@ -1,0 +1,39 @@
+name: Set thumbnails on existing videos
+
+on:
+  workflow_dispatch:
+    inputs:
+      pairs:
+        description: "Space-separated VIDEO_ID=repo/path.mp4 (frame thumb) or VIDEO_ID=long:INDEX"
+        required: true
+      at:
+        description: Second of the video used for frame thumbnails
+        required: false
+        default: "1.0"
+
+permissions:
+  contents: read
+
+jobs:
+  thumbs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set thumbnails
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          PAIRS: ${{ inputs.pairs }}
+          AT: ${{ inputs.at }}
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-dejavu-core
+          pip install -q pillow
+          for p in $PAIRS; do
+            id="${p%%=*}"; src="${p#*=}"
+            case "$src" in
+              long:*) python3 scripts/thumb.py long --index "${src#long:}" --out "t-$id.jpg" ;;
+              *) python3 scripts/thumb.py frame --video "$src" --at "${AT:-1.0}" --out "t-$id.jpg" ;;
+            esac
+            python3 scripts/yt_upload.py thumb "$id" "t-$id.jpg"
+          done

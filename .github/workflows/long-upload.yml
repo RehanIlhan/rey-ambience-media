@@ -32,7 +32,7 @@ jobs:
       - name: Packages
         run: |
           sudo apt-get update -q && sudo apt-get install -y -q ffmpeg fonts-dejavu-core
-          pip install -q numpy scipy
+          pip install -q numpy scipy pillow
       - name: Render
         run: python ambience/daily.py --media work --index "${{ inputs.index }}" --hours "${{ inputs.hours }}"
       - name: Upload long video
@@ -52,13 +52,15 @@ jobs:
           PY
           video=$(ls work/long/*.mp4 | head -1)
           ls -la "$video"
-          python3 scripts/yt_upload.py "$video" meta.json | tee upload.txt
+          python3 scripts/thumb.py long --index "${{ inputs.index }}" --hours "${{ inputs.hours }}" --out thumb.jpg
+          python3 scripts/yt_upload.py "$video" meta.json thumb.jpg | tee upload.txt
       - name: Log
         run: |
           mkdir -p long-posts
           slug=$(basename $(ls work/posts/*.json | head -1) .json)
           cp work/posts/$slug.json long-posts/
-          echo "$(cat upload.txt)" > long-posts/$slug.url
+          head -1 upload.txt > long-posts/$slug.url
+          tail -1 upload.txt >> long-posts/$slug.url
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add long-posts

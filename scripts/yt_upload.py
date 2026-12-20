@@ -5,7 +5,8 @@ Credentials come only from environment variables (GitHub Actions secrets):
 Nothing secret is read from or written to files.
 
 Usage:
-  python3 ambience/yt_upload.py video.mp4 meta.json
+  python3 scripts/yt_upload.py video.mp4 meta.json [thumb.jpg]
+  python3 scripts/yt_upload.py thumb VIDEO_ID thumb.jpg
 meta.json: {"title": ..., "description": ..., "tags": [...],
             "privacy": "public", "category": "10", "made_for_kids": false}
 
@@ -14,6 +15,7 @@ Standard library only, so it runs on a bare GitHub Actions runner.
 import json
 import os
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -67,9 +69,30 @@ def upload(path, meta):
     return res["id"], res["status"].get("privacyStatus")
 
 
+def set_thumbnail(video_id, jpg):
+    """thumbnails.set (allowed with the youtube.upload scope; channel must be verified)."""
+    tok = access_token()
+    with open(jpg, "rb") as f:
+        req = urllib.request.Request(
+            "https://www.googleapis.com/upload/youtube/v3/thumbnails/set"
+            f"?videoId={video_id}&uploadType=media", f.read(), method="POST",
+            headers={"Authorization": f"Bearer {tok}", "Content-Type": "image/jpeg"})
+    try:
+        with urllib.request.urlopen(req) as r:
+            json.load(r)
+        return "thumbnail set"
+    except urllib.error.HTTPError as e:
+        return f"thumbnail FAILED {e.code}: {e.read().decode()[:300]}"
+
+
 if __name__ == "__main__":
-    if len(sys.argv) != 3:
+    if len(sys.argv) == 4 and sys.argv[1] == "thumb":
+        print(sys.argv[2], set_thumbnail(sys.argv[2], sys.argv[3]))
+        sys.exit(0)
+    if len(sys.argv) not in (3, 4):
         sys.exit(__doc__)
     with open(sys.argv[2], encoding="utf-8") as f:
         vid, privacy = upload(sys.argv[1], json.load(f))
     print(f"https://youtu.be/{vid} ({privacy})")
+    if len(sys.argv) == 4:
+        print(set_thumbnail(vid, sys.argv[3]))
