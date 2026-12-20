@@ -1,0 +1,32 @@
+name: Sound research (top ambience videos)
+
+on:
+  workflow_dispatch:
+    inputs:
+      top:
+        description: Videos per sound type
+        required: false
+        default: "4"
+
+permissions:
+  contents: write
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Analyse
+        env:
+          TOP: ${{ inputs.top }}
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install -q -U yt-dlp numpy scipy
+          python3 scripts/sound_research.py
+      - name: Commit results
+        run: |
+          git config user.name "rain-bot"; git config user.email "actions@users.noreply.github.com"
+          git add research
+          git commit -m "Sound research: top ambience videos" || exit 0
+          git pull --rebase -q && git push
