@@ -13,6 +13,9 @@ import random
 import subprocess
 import urllib.request
 
+import sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "ambience"))
+from sounds import label  # noqa: E402
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 
 FD = "/usr/share/fonts/truetype/dejavu/"
@@ -40,6 +43,7 @@ def cover(img, w, h):
 
 def long_thumb(index, hours, out):
     p = json.load(open(os.path.join(ROOT, "ambience/playlist.json")))[index]
+    lab = label(p.get("long_sound", p.get("preset")))
     W, H = 1280, 720
     src = met(p["met"])
     m = 0.04  # trim scan borders / frame edges
@@ -47,12 +51,12 @@ def long_thumb(index, hours, out):
     img = cover(src, W, H)
     img = ImageEnhance.Contrast(ImageEnhance.Color(img).enhance(0.85)).enhance(1.08)
     # cool rainy tint
-    img = Image.blend(img, Image.new("RGB", (W, H), (40, 60, 85)), 0.18)
+    img = Image.blend(img, Image.new("RGB", (W, H), (90, 50, 20) if lab[0] == "Crackling fire" else (40, 60, 85)), 0.18 if lab[5] else 0.1)
     # rain streaks
     rain = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     d = ImageDraw.Draw(rain)
     rnd = random.Random(index)
-    for _ in range(900):
+    for _ in range(900 if lab[5] else 0):
         x, y, ln = rnd.uniform(-60, W), rnd.uniform(-40, H), rnd.uniform(14, 40)
         d.line([(x, y), (x + ln * 0.18, y + ln)], fill=(220, 230, 240, rnd.randint(40, 110)), width=1)
     rain = rain.filter(ImageFilter.GaussianBlur(0.6))
@@ -66,12 +70,13 @@ def long_thumb(index, hours, out):
     img = Image.alpha_composite(img, shade)
     d = ImageDraw.Draw(img)
     h = f"{hours} HOUR" if hours == 1 else f"{hours} HOURS"
-    tag = f"{h}  ·  RAIN SOUNDS"
+    tag = f"{h}  ·  {lab[2]}"
     f1 = font("DejaVuSans-Bold.ttf", 34)
     tw = d.textlength(tag, font=f1)
     d.rounded_rectangle([56, 52, 56 + tw + 40, 52 + 60], 12, fill=(15, 20, 30, 200))
     d.text((76, 60), tag, font=f1, fill=(255, 214, 120))
-    big = f"Rain in {p['place']}, {p['year']}"
+    word = {"Calm rain": "Rain", "Soft rain": "Rain"}.get(lab[0], lab[0])
+    big = f"{word} in {p['place']}, {p['year']}"
     size = 104
     while d.textlength(big, font=font("DejaVuSerif-Bold.ttf", size)) > W - 120:
         size -= 4

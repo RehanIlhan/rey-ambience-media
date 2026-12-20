@@ -80,16 +80,49 @@ def visual_loop(image: str, out: str, w: int, h: int, seconds: int, rain: str,
          "-g", str(FPS * 10), "-pix_fmt", "yuv420p", out])
 
 
-def long_video(image: str, audio: str, out: str, seconds: int, loop_s: int = 60) -> None:
+def caption_vf(textfile: str, start: float = 4.0, end: float = 34.0) -> str:
+    a = f"min(1,min((t-{start})/1.5,({end}-t)/1.5))"
+    return (f",drawtext=fontfile={FONT}:textfile='{textfile}':fontcolor=white:fontsize=46:"
+            f"line_spacing=14:x=(w-text_w)/2:y=h*0.80-text_h/2:"
+            f"box=1:boxcolor=black@0.38:boxborderw=26:"
+            f"shadowcolor=black@0.6:shadowx=2:shadowy=2:"
+            f"enable='between(t,{start},{end})':alpha='{a}'")
+
+
+def long_video(image: str, audio: str, out: str, seconds: int, loop_s: int = 60,
+               captions: list[str] | None = None, rain: bool = True) -> None:
+    """A 60 s loop repeated; minutes that carry a story caption use a captioned
+    copy of the same loop, so the hour is still assembled by stream copy."""
+    import textwrap
+    captions = captions or []
     with tempfile.TemporaryDirectory() as td:
-        rain = os.path.join(td, "rain.mp4")
+        rain_v = os.path.join(td, "rain.mp4")
+        rain_layer(rain_v, 960, 540)
+        op = 0.12 if rain else 0.0
         loop = os.path.join(td, "loop.mp4")
-        rain_layer(rain, 960, 540)
-        visual_loop(image, loop, 1920, 1080, loop_s, rain, 0.12, grain=0, vbits="150k")
-        run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", loop,
+        visual_loop(image, loop, 1920, 1080, loop_s, rain_v, op, grain=0, vbits="150k")
+        minutes = max(1, seconds // loop_s)
+        spacing = max(1, minutes // max(1, len(captions))) if captions else 0
+        cap_at = {}
+        for k, text in enumerate(captions):
+            m = k * spacing
+            if m >= minutes:
+                break
+            tf = os.path.join(td, f"cap{k}.txt")
+            with open(tf, "w") as f:
+                f.write(textwrap.fill(text, 52))
+            cl = os.path.join(td, f"loop_cap{k}.mp4")
+            visual_loop(image, cl, 1920, 1080, loop_s, rain_v, op, grain=0, vbits="150k",
+                        extra_vf=caption_vf(tf))
+            cap_at[m] = cl
+        lst = os.path.join(td, "list.txt")
+        with open(lst, "w") as f:
+            for m in range(minutes + 1):
+                f.write(f"file '{cap_at.get(m, loop)}'\n")
+        run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst,
              "-i", audio, "-map", "0:v", "-map", "1:a", "-t", str(seconds),
-             "-c:v", "copy", "-c:a", "aac", "-b:a", "64k", "-movflags", "+faststart",
-             out])
+             "-c:v", "copy", "-af", "loudnorm=I=-22:TP=-2:LRA=11",
+             "-c:a", "aac", "-b:a", "64k", "-movflags", "+faststart", out])
 
 
 def esc(text: str) -> str:
@@ -127,9 +160,13 @@ def main() -> None:
     ap.add_argument("--seconds", type=int)
     ap.add_argument("--hook", default="")
     ap.add_argument("--cta", default="full hour on YouTube")
+    ap.add_argument("--captions", default="", help="JSON file with a list of story lines")
+    ap.add_argument("--no-rain", action="store_true", help="no rain streaks (non-rain sounds)")
     a = ap.parse_args()
     if a.kind == "long":
-        long_video(a.image, a.audio, a.out, a.seconds or 3600)
+        import json
+        caps = json.load(open(a.captions)) if a.captions else []
+        long_video(a.image, a.audio, a.out, a.seconds or 3600, captions=caps, rain=not a.no_rain)
     else:
         short_video(a.image, a.audio, a.out, a.hook, a.cta, a.seconds or 20)
 

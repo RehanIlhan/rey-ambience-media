@@ -20,6 +20,8 @@ import tempfile
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from sounds import label  # noqa: E402
 RAW = "https://raw.githubusercontent.com/RehanIlhan/rey-ambience-media/main/"
 MOOD = {
     "rain_calm": ("Calm rain", "🌧️"),
@@ -44,23 +46,28 @@ def met_image(met_id: int, dest: str) -> dict:
     return meta
 
 
-def texts(p: dict, hours: int, long_url: str, short_url: str) -> dict:
+def texts(p: dict, hours: int, long_url: str, short_url: str, story: list | None = None) -> dict:
     mood, icon = MOOD[p["preset"]]
+    lmood, licon, _tag, noun, ltags, _rain = label(p.get("long_sound", p["preset"]))
     place_tag = "#" + re.sub(r"[^A-Za-z]", "", p["place"].split(",")[0]).lower()
     artist_tag = "#" + re.sub(r"[^A-Za-z]", "", p["artist"].split()[-1]).lower()
     credit = (f'Painting: {p["artist"]}, "{p["work"]}" ({p["year"]}), The Metropolitan '
               f"Museum of Art, Open Access (public domain, CC0, object {p['met']}).\n"
               "Sound: original rain soundscape, synthesised for this video.")
+    lcredit = credit.replace("original rain soundscape", f"original {noun} soundscape")
     h = f"{hours} hour" + ("s" if hours > 1 else "")
+    story_txt = ("\n\nThe story on screen:\n" + "\n".join("- " + s for s in story)) if story else ""
     return {
         "youtube_long": {
-            "title": f"{mood} in {p['place']}, {p['year']} {icon} {h} inside a {p['artist']} painting | sleep, study, relax"[:100],
-            "description": (f"{h} of {mood.lower()} inside {p['artist']}'s {p['work']} "
-                            f"({p['year']}). Leave it on for sleep, focus, reading or study.\n\n"
-                            f"{credit}\n\n{HASHTAGS} {place_tag} {artist_tag}"),
-            "tags": ["rain sounds", "rain for sleep", "rain shower", "relaxing sounds",
+            "title": f"{lmood} in {p['place']}, {p['year']} {licon} {h} inside a {p['artist']} painting | sleep, study, relax"[:100],
+            "description": (f"{h} of {lmood.lower()} inside {p['artist']}'s {p['work']} "
+                            f"({p['year']}). No talking: the painting's story appears as short "
+                            f"captions every few minutes. Leave it on for sleep, focus, reading or study."
+                            f"{story_txt}\n\n"
+                            f"{lcredit}\n\n{ltags} #relaxingsounds #sleepsounds #studyambience #arthistory {place_tag} {artist_tag}"),
+            "tags": [f"{noun} sounds", f"{noun} for sleep", "relaxing sounds",
                      "study ambience", "sleep sounds", "art history", p["place"],
-                     p["artist"], f"{h} rain"],
+                     p["artist"], f"{h} {noun}"],
             "video_url": long_url,
         },
         "youtube_short": {
@@ -105,13 +112,20 @@ def main() -> None:
         snd_long = os.path.join(td, "long.wav")
         snd_short = os.path.join(td, "short.wav")
         py = sys.executable
-        subprocess.run([py, os.path.join(HERE, "soundscape.py"), "--seconds", str(secs),
-                        "--seed", str(seed), "--preset", p["preset"], snd_long], check=True)
+        ls = p.get("long_sound", p["preset"])
+        gen = "nature.py" if not label(ls)[5] else "soundscape.py"
+        subprocess.run([py, os.path.join(HERE, gen), "--seconds", str(secs),
+                        "--seed", str(seed), "--preset", ls, snd_long], check=True)
+        stories = json.load(open(os.path.join(HERE, "long_stories.json")))
+        story = stories.get(str(idx % len(playlist)), [])
+        caps = os.path.join(td, "caps.json")
+        json.dump(story, open(caps, "w"))
         subprocess.run([py, os.path.join(HERE, "soundscape.py"), "--seconds", "20",
                         "--seed", str(seed + 500), "--preset", p["preset"], snd_short], check=True)
         hook = f"POV: {MOOD[p['preset']][0].lower()} in {p['place']}, {p['year']}"
         subprocess.run([py, os.path.join(HERE, "render.py"), "long", img, snd_long,
-                        os.path.join(a.media, long_rel), "--seconds", str(secs)], check=True)
+                        os.path.join(a.media, long_rel), "--seconds", str(secs),
+                        "--captions", caps] + ([] if label(ls)[5] else ["--no-rain"]), check=True)
         subprocess.run([py, os.path.join(HERE, "render.py"), "short", img, snd_short,
                         os.path.join(a.media, short_rel), "--hook", hook,
                         "--cta", f"full {a.hours} hour on YouTube"], check=True)
@@ -120,7 +134,7 @@ def main() -> None:
     if size > 95:
         sys.exit(f"{long_rel} is {size:.0f} MB, over the 100 MB upload limit")
     post = {"index": idx, "slug": slug, "painting": p,
-            **texts(p, a.hours, RAW + long_rel, RAW + short_rel)}
+            **texts(p, a.hours, RAW + long_rel, RAW + short_rel, story)}
     json.dump(post, open(os.path.join(a.media, "posts", f"{slug}.json"), "w"),
               indent=2, ensure_ascii=False)
     if a.index is None:

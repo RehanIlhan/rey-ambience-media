@@ -23,6 +23,7 @@ PRESETS = {
     # body; thunder: expected thunder rolls per hour; gust: slow swell depth.
     "rain_city": dict(bed=0.20, drops=140, rumble=0.10, thunder=4, gust=0.35),
     "rain_heavy": dict(bed=0.30, drops=260, rumble=0.16, thunder=8, gust=0.45),
+    "storm": dict(bed=0.28, drops=230, rumble=0.15, thunder=40, gust=0.5),
     "rain_soft": dict(bed=0.12, drops=70, rumble=0.06, thunder=0, gust=0.25),
     # calm: darker and quieter, for sleep/relax; highs rolled off, no thunder
     "rain_calm": dict(bed=0.10, drops=45, rumble=0.07, thunder=0, gust=0.15,
