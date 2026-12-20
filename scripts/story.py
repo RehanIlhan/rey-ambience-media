@@ -285,9 +285,10 @@ def main():
     tsize = 66
     while tsize > 36 and font("DejaVuSerif-Bold.ttf", tsize).getlength(story["title"]) > W - 120:
         tsize -= 2
-    title = text_layer([story["title"]], font("DejaVuSerif-Bold.ttf", tsize), top - 210,
+    ty = max(top - 210, 40)
+    title = text_layer([story["title"]], font("DejaVuSerif-Bold.ttf", tsize), ty,
                        fill=(240, 230, 210), stroke=4)
-    credit = text_layer([story["credit"]], font("DejaVuSerif.ttf", 36), top - 115,
+    credit = text_layer([story["credit"]], font("DejaVuSerif.ttf", 36), ty + 95,
                         fill=(210, 200, 180), stroke=3)
 
     fr = Frames(img, depth, story)
