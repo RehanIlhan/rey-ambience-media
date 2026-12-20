@@ -1,26 +1,906 @@
 {
  "rain": {
-  "error": "'response'"
+  "found": 60,
+  "candidates": [
+   {
+    "identifier": "relaxingrainsounds",
+    "title": "Nature Sounds - Rain Sounds",
+    "creator": null,
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "downloads": 112384,
+    "file": "Light Gentle Rain Part 1.mp3",
+    "duration_s": 1909,
+    "url": "https://archive.org/download/relaxingrainsounds/Light%20Gentle%20Rain%20Part%201.mp3",
+    "page": "https://archive.org/details/relaxingrainsounds",
+    "audio": {
+     "centroid_hz": 1609,
+     "band_energy": {
+      "0-150": 0.21,
+      "150-500": 0.081,
+      "500-2000": 0.459,
+      "2000-6000": 0.195,
+      "6000-22050": 0.055
+     },
+     "flatness": 0.0002,
+     "level_spread_db": 14.1,
+     "onsets_per_sec": 0.53,
+     "stereo_corr": 0.169,
+     "lufs": -21.6
+    },
+    "preview": "research/ia/preview/rain-1.mp3"
+   },
+   {
+    "identifier": "thegreenovercoat_2005_librivox",
+    "title": "The Green Overcoat",
+    "creator": "Hilaire Belloc",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 28431,
+    "file": "greenovercoat_06_belloc_64kb.mp3",
+    "duration_s": 2329,
+    "url": "https://archive.org/download/thegreenovercoat_2005_librivox/greenovercoat_06_belloc_64kb.mp3",
+    "page": "https://archive.org/details/thegreenovercoat_2005_librivox",
+    "audio": {
+     "centroid_hz": 672,
+     "band_energy": {
+      "0-150": 0.209,
+      "150-500": 0.521,
+      "500-2000": 0.225,
+      "2000-6000": 0.026,
+      "6000-22050": 0.019
+     },
+     "flatness": 0.0001,
+     "level_spread_db": 51.9,
+     "onsets_per_sec": 0.8,
+     "stereo_corr": 1.0,
+     "lufs": -27.3
+    },
+    "preview": "research/ia/preview/rain-2.mp3"
+   },
+   {
+    "identifier": "ngm05_1506_librivox",
+    "title": "The National Geographic Magazine Vol. 05",
+    "creator": "Various",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 24829,
+    "file": "ngm05_03_128kb.mp3",
+    "duration_s": 3435,
+    "url": "https://archive.org/download/ngm05_1506_librivox/ngm05_03_128kb.mp3",
+    "page": "https://archive.org/details/ngm05_1506_librivox",
+    "audio": {
+     "centroid_hz": 514,
+     "band_energy": {
+      "0-150": 0.0,
+      "150-500": 0.7,
+      "500-2000": 0.281,
+      "2000-6000": 0.012,
+      "6000-22050": 0.007
+     },
+     "flatness": 0.0025,
+     "level_spread_db": 52.0,
+     "onsets_per_sec": 1.0,
+     "stereo_corr": 1.0,
+     "lufs": -23.7
+    },
+    "preview": "research/ia/preview/rain-3.mp3"
+   },
+   {
+    "identifier": "rain-sounds-for-sleep-1",
+    "title": "RAIN SOUNDS FOR SLEEP 1",
+    "creator": "Leonardo Gonzalez",
+    "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 3529,
+    "file": "RAIN SOUNDS FOR SLEEP 1.mp3",
+    "duration_s": 8128,
+    "url": "https://archive.org/download/rain-sounds-for-sleep-1/RAIN%20SOUNDS%20FOR%20SLEEP%201.mp3",
+    "page": "https://archive.org/details/rain-sounds-for-sleep-1",
+    "audio": {
+     "centroid_hz": 1884,
+     "band_energy": {
+      "0-150": 0.075,
+      "150-500": 0.19,
+      "500-2000": 0.479,
+      "2000-6000": 0.18,
+      "6000-22050": 0.076
+     },
+     "flatness": 0.0077,
+     "level_spread_db": 2.5,
+     "onsets_per_sec": 0.58,
+     "stereo_corr": 0.354,
+     "lufs": -31.6
+    },
+    "preview": "research/ia/preview/rain-4.mp3"
+   }
+  ]
  },
  "storm": {
-  "error": "'response'"
+  "found": 46,
+  "candidates": [
+   {
+    "identifier": "spc166_1704_librivox",
+    "title": "Short Poetry Collection 166",
+    "creator": "Various",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 222586,
+    "file": "spc166_collegebreakfastparty_jjm_128kb.mp3",
+    "duration_s": 2772,
+    "url": "https://archive.org/download/spc166_1704_librivox/spc166_collegebreakfastparty_jjm_128kb.mp3",
+    "page": "https://archive.org/details/spc166_1704_librivox",
+    "audio": {
+     "centroid_hz": 481,
+     "band_energy": {
+      "0-150": 0.189,
+      "150-500": 0.535,
+      "500-2000": 0.249,
+      "2000-6000": 0.023,
+      "6000-22050": 0.004
+     },
+     "flatness": 0.0018,
+     "level_spread_db": 42.9,
+     "onsets_per_sec": 0.75,
+     "stereo_corr": 1.0,
+     "lufs": -23.6
+    },
+    "preview": "research/ia/preview/storm-1.mp3"
+   },
+   {
+    "identifier": "oakdale_affair_rs_librivox",
+    "title": "The Oakdale Affair",
+    "creator": "Edgar Rice Burroughs",
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "downloads": 75281,
+    "file": "oakdale_15_burroughs.mp3",
+    "duration_s": 1458,
+    "url": "https://archive.org/download/oakdale_affair_rs_librivox/oakdale_15_burroughs.mp3",
+    "page": "https://archive.org/details/oakdale_affair_rs_librivox",
+    "audio": {
+     "centroid_hz": 498,
+     "band_energy": {
+      "0-150": 0.061,
+      "150-500": 0.586,
+      "500-2000": 0.334,
+      "2000-6000": 0.018,
+      "6000-22050": 0.002
+     },
+     "flatness": 0.0007,
+     "level_spread_db": 46.2,
+     "onsets_per_sec": 0.73,
+     "stereo_corr": 1.0,
+     "lufs": -21.5
+    },
+    "preview": "research/ia/preview/storm-2.mp3"
+   },
+   {
+    "identifier": "ThunderStorm_943",
+    "title": "Thunder Storm",
+    "creator": "chillachella",
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "downloads": 74741,
+    "file": "NaturalSounds-Thunderstorm.ogg",
+    "duration_s": 2050,
+    "url": "https://archive.org/download/ThunderStorm_943/NaturalSounds-Thunderstorm.ogg",
+    "page": "https://archive.org/details/ThunderStorm_943",
+    "audio": {
+     "centroid_hz": 668,
+     "band_energy": {
+      "0-150": 0.702,
+      "150-500": 0.144,
+      "500-2000": 0.051,
+      "2000-6000": 0.07,
+      "6000-22050": 0.034
+     },
+     "flatness": 0.0034,
+     "level_spread_db": 19.9,
+     "onsets_per_sec": 0.38,
+     "stereo_corr": 0.376,
+     "lufs": -35.1
+    },
+    "preview": "research/ia/preview/storm-3.mp3"
+   },
+   {
+    "identifier": "thunderstorm_ms_relax_water",
+    "title": "thunderstorm",
+    "creator": "jorrell.org",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 7596,
+    "file": "thunderstorm.mp3",
+    "duration_s": 1800,
+    "url": "https://archive.org/download/thunderstorm_ms_relax_water/thunderstorm.mp3",
+    "page": "https://archive.org/details/thunderstorm_ms_relax_water",
+    "audio": {
+     "centroid_hz": 1400,
+     "band_energy": {
+      "0-150": 0.33,
+      "150-500": 0.241,
+      "500-2000": 0.228,
+      "2000-6000": 0.133,
+      "6000-22050": 0.068
+     },
+     "flatness": 0.0034,
+     "level_spread_db": 5.8,
+     "onsets_per_sec": 0.32,
+     "stereo_corr": 0.507,
+     "lufs": -20.6
+    },
+    "preview": "research/ia/preview/storm-4.mp3"
+   }
+  ]
  },
  "stream": {
-  "error": "'response'"
+  "found": 45,
+  "candidates": [
+   {
+    "identifier": "32caliber_1003_librivox",
+    "title": "32 Caliber",
+    "creator": "Donald McGibney",
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "downloads": 755419,
+    "file": "32caliber_03_mcgibeny.mp3",
+    "duration_s": 1411,
+    "url": "https://archive.org/download/32caliber_1003_librivox/32caliber_03_mcgibeny.mp3",
+    "page": "https://archive.org/details/32caliber_1003_librivox",
+    "audio": {
+     "centroid_hz": 641,
+     "band_energy": {
+      "0-150": 0.005,
+      "150-500": 0.671,
+      "500-2000": 0.277,
+      "2000-6000": 0.039,
+      "6000-22050": 0.008
+     },
+     "flatness": 0.0025,
+     "level_spread_db": 44.9,
+     "onsets_per_sec": 0.88,
+     "stereo_corr": 1.0,
+     "lufs": -24.6
+    },
+    "preview": "research/ia/preview/stream-1.mp3"
+   },
+   {
+    "identifier": "narrative_captivity_tg_librivox",
+    "title": "Narrative of My Captivity Among the Sioux Indians",
+    "creator": "Fanny Kelly",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "downloads": 383326,
+    "file": "narrativeofmycaptivity_08_kelly.ogg",
+    "duration_s": 1799,
+    "url": "https://archive.org/download/narrative_captivity_tg_librivox/narrativeofmycaptivity_08_kelly.ogg",
+    "page": "https://archive.org/details/narrative_captivity_tg_librivox",
+    "audio": {
+     "centroid_hz": 671,
+     "band_energy": {
+      "0-150": 0.002,
+      "150-500": 0.524,
+      "500-2000": 0.414,
+      "2000-6000": 0.049,
+      "6000-22050": 0.011
+     },
+     "flatness": 0.0008,
+     "level_spread_db": 40.3,
+     "onsets_per_sec": 0.78,
+     "stereo_corr": 1.0,
+     "lufs": -22.3
+    },
+    "preview": "research/ia/preview/stream-2.mp3"
+   },
+   {
+    "identifier": "bearcreek01_howard_rkw_librivox",
+    "title": "Bear Creek Collection Vol. 01",
+    "creator": "Robert E. Howard",
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "downloads": 154807,
+    "file": "bearcreek01_07_waronbearcreek_howard.mp3",
+    "duration_s": 2749,
+    "url": "https://archive.org/download/bearcreek01_howard_rkw_librivox/bearcreek01_07_waronbearcreek_howard.mp3",
+    "page": "https://archive.org/details/bearcreek01_howard_rkw_librivox",
+    "audio": {
+     "centroid_hz": 479,
+     "band_energy": {
+      "0-150": 0.316,
+      "150-500": 0.369,
+      "500-2000": 0.283,
+      "2000-6000": 0.032,
+      "6000-22050": 0.0
+     },
+     "flatness": 0.0006,
+     "level_spread_db": 29.9,
+     "onsets_per_sec": 0.8,
+     "stereo_corr": 1.0,
+     "lufs": -32.5
+    },
+    "preview": "research/ia/preview/stream-3.mp3"
+   },
+   {
+    "identifier": "master_of_mysteries_jms_librivox",
+    "title": "A Master of Mysteries",
+    "creator": "L. T. Meade and Robert Eustace",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 90787,
+    "file": "masterofmysteries_04_meade.mp3",
+    "duration_s": 2448,
+    "url": "https://archive.org/download/master_of_mysteries_jms_librivox/masterofmysteries_04_meade.mp3",
+    "page": "https://archive.org/details/master_of_mysteries_jms_librivox",
+    "audio": {
+     "centroid_hz": 753,
+     "band_energy": {
+      "0-150": 0.0,
+      "150-500": 0.509,
+      "500-2000": 0.44,
+      "2000-6000": 0.05,
+      "6000-22050": 0.001
+     },
+     "flatness": 0.0002,
+     "level_spread_db": 50.6,
+     "onsets_per_sec": 0.9,
+     "stereo_corr": 1.0,
+     "lufs": -22.9
+    },
+    "preview": "research/ia/preview/stream-4.mp3"
+   }
+  ]
  },
  "water": {
-  "error": "'response'"
+  "found": 26,
+  "candidates": [
+   {
+    "identifier": "spc188_1902_librivox",
+    "title": "Short Poetry Collection 188",
+    "creator": "Various",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 101945,
+    "file": "spc188_underthewillows_ss_128kb.mp3",
+    "duration_s": 1301,
+    "url": "https://archive.org/download/spc188_1902_librivox/spc188_underthewillows_ss_128kb.mp3",
+    "page": "https://archive.org/details/spc188_1902_librivox",
+    "audio": {
+     "centroid_hz": 732,
+     "band_energy": {
+      "0-150": 0.0,
+      "150-500": 0.763,
+      "500-2000": 0.185,
+      "2000-6000": 0.015,
+      "6000-22050": 0.038
+     },
+     "flatness": 0.0049,
+     "level_spread_db": 54.7,
+     "onsets_per_sec": 0.87,
+     "stereo_corr": 1.0,
+     "lufs": -24.2
+    },
+    "preview": "research/ia/preview/water-1.mp3"
+   },
+   {
+    "identifier": "hyp022_mar301880_2007_librivox",
+    "title": "Harper's Young People, Vol. 01, Issue 22, March 30, 1880",
+    "creator": "Various",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 68686,
+    "file": "hyp022_08_various_64kb.mp3",
+    "duration_s": 997,
+    "url": "https://archive.org/download/hyp022_mar301880_2007_librivox/hyp022_08_various_64kb.mp3",
+    "page": "https://archive.org/details/hyp022_mar301880_2007_librivox",
+    "audio": {
+     "centroid_hz": 944,
+     "band_energy": {
+      "0-150": 0.001,
+      "150-500": 0.729,
+      "500-2000": 0.17,
+      "2000-6000": 0.067,
+      "6000-22050": 0.033
+     },
+     "flatness": 0.0001,
+     "level_spread_db": 53.9,
+     "onsets_per_sec": 0.65,
+     "stereo_corr": 1.0,
+     "lufs": -26.2
+    },
+    "preview": "research/ia/preview/water-2.mp3"
+   },
+   {
+    "identifier": "elektra-sound-studios-session-february-9-1969-jomo-and-the-smoothies-jam-session",
+    "title": "Elektra sound studios session, February 9, 1969, Jomo and the smoothies, jam session, June, 1971+Extra poems (432 Hz)",
+    "creator": "STEF68",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 41895,
+    "file": "48 - Orange county suite.mp3",
+    "duration_s": 506,
+    "url": "https://archive.org/download/elektra-sound-studios-session-february-9-1969-jomo-and-the-smoothies-jam-session/48%20-%20Orange%20county%20suite.mp3",
+    "page": "https://archive.org/details/elektra-sound-studios-session-february-9-1969-jomo-and-the-smoothies-jam-session",
+    "audio": {
+     "centroid_hz": 959,
+     "band_energy": {
+      "0-150": 0.053,
+      "150-500": 0.458,
+      "500-2000": 0.342,
+      "2000-6000": 0.135,
+      "6000-22050": 0.013
+     },
+     "flatness": 0.001,
+     "level_spread_db": 22.0,
+     "onsets_per_sec": 0.95,
+     "stereo_corr": 0.875,
+     "lufs": -15.9
+    },
+    "preview": "research/ia/preview/water-3.mp3"
+   },
+   {
+    "identifier": "runningwater_1106_nc_librivox",
+    "title": "Running Water",
+    "creator": "A. E. W. Mason",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 37465,
+    "file": "runningwater_21_mason.mp3",
+    "duration_s": 1828,
+    "url": "https://archive.org/download/runningwater_1106_nc_librivox/runningwater_21_mason.mp3",
+    "page": "https://archive.org/details/runningwater_1106_nc_librivox",
+    "audio": {
+     "centroid_hz": 490,
+     "band_energy": {
+      "0-150": 0.229,
+      "150-500": 0.647,
+      "500-2000": 0.079,
+      "2000-6000": 0.033,
+      "6000-22050": 0.012
+     },
+     "flatness": 0.0015,
+     "level_spread_db": 42.7,
+     "onsets_per_sec": 0.9,
+     "stereo_corr": 1.0,
+     "lufs": -21.4
+    },
+    "preview": "research/ia/preview/water-4.mp3"
+   }
+  ]
  },
  "fire": {
-  "error": "'response'"
+  "found": 48,
+  "candidates": [
+   {
+    "identifier": "yogasutras1917edition_2008_librivox",
+    "title": "The Yoga Sutras of Patanjali (1917 edition)",
+    "creator": "Patanjali",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 533776,
+    "file": "yogasutrasofpatanjali_03_patanjali_64kb.mp3",
+    "duration_s": 4207,
+    "url": "https://archive.org/download/yogasutras1917edition_2008_librivox/yogasutrasofpatanjali_03_patanjali_64kb.mp3",
+    "page": "https://archive.org/details/yogasutras1917edition_2008_librivox",
+    "audio": {
+     "centroid_hz": 564,
+     "band_energy": {
+      "0-150": 0.171,
+      "150-500": 0.689,
+      "500-2000": 0.086,
+      "2000-6000": 0.037,
+      "6000-22050": 0.017
+     },
+     "flatness": 0.0001,
+     "level_spread_db": 59.3,
+     "onsets_per_sec": 0.7,
+     "stereo_corr": 1.0,
+     "lufs": -27.2
+    },
+    "preview": "research/ia/preview/fire-1.mp3"
+   },
+   {
+    "identifier": "hauntedbookshop_0807_librivox",
+    "title": "The Haunted Bookshop",
+    "creator": "Christopher Morley",
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "downloads": 300619,
+    "file": "hauntedbookshop_01_morley.mp3",
+    "duration_s": 1844,
+    "url": "https://archive.org/download/hauntedbookshop_0807_librivox/hauntedbookshop_01_morley.mp3",
+    "page": "https://archive.org/details/hauntedbookshop_0807_librivox",
+    "audio": {
+     "centroid_hz": 719,
+     "band_energy": {
+      "0-150": 0.003,
+      "150-500": 0.596,
+      "500-2000": 0.342,
+      "2000-6000": 0.049,
+      "6000-22050": 0.01
+     },
+     "flatness": 0.0023,
+     "level_spread_db": 44.0,
+     "onsets_per_sec": 0.68,
+     "stereo_corr": 1.0,
+     "lufs": -24.4
+    },
+    "preview": "research/ia/preview/fire-2.mp3"
+   },
+   {
+    "identifier": "understood_betsy_0808_lah_librivox",
+    "title": "Understood Betsy",
+    "creator": "Dorothy Canfield Fisher",
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "downloads": 275771,
+    "file": "understoodbetsy_11_fisher.mp3",
+    "duration_s": 2323,
+    "url": "https://archive.org/download/understood_betsy_0808_lah_librivox/understoodbetsy_11_fisher.mp3",
+    "page": "https://archive.org/details/understood_betsy_0808_lah_librivox",
+    "audio": {
+     "centroid_hz": 500,
+     "band_energy": {
+      "0-150": 0.025,
+      "150-500": 0.727,
+      "500-2000": 0.233,
+      "2000-6000": 0.006,
+      "6000-22050": 0.008
+     },
+     "flatness": 0.0008,
+     "level_spread_db": 29.2,
+     "onsets_per_sec": 0.82,
+     "stereo_corr": 1.0,
+     "lufs": -21.6
+    },
+    "preview": "research/ia/preview/fire-3.mp3"
+   },
+   {
+    "identifier": "around_the_campfire_1803_librivox",
+    "title": "Around The Campfire",
+    "creator": "Sir Charles G. D. Roberts",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 187731,
+    "file": "aroundthecampfire_02_roberts_128kb.mp3",
+    "duration_s": 3364,
+    "url": "https://archive.org/download/around_the_campfire_1803_librivox/aroundthecampfire_02_roberts_128kb.mp3",
+    "page": "https://archive.org/details/around_the_campfire_1803_librivox",
+    "audio": {
+     "centroid_hz": 551,
+     "band_energy": {
+      "0-150": 0.03,
+      "150-500": 0.646,
+      "500-2000": 0.297,
+      "2000-6000": 0.024,
+      "6000-22050": 0.004
+     },
+     "flatness": 0.0015,
+     "level_spread_db": 28.9,
+     "onsets_per_sec": 0.7,
+     "stereo_corr": 1.0,
+     "lufs": -22.8
+    },
+    "preview": "research/ia/preview/fire-4.mp3"
+   }
+  ]
  },
  "birds": {
-  "error": "'response'"
+  "found": 22,
+  "candidates": [
+   {
+    "identifier": "green_mansions_0808_librivox",
+    "title": "Green Mansions",
+    "creator": "Hudson, W. H.",
+    "license": "http://creativecommons.org/licenses/publicdomain/",
+    "downloads": 62040,
+    "file": "greenmansions_01_hudson.ogg",
+    "duration_s": 2196,
+    "url": "https://archive.org/download/green_mansions_0808_librivox/greenmansions_01_hudson.ogg",
+    "page": "https://archive.org/details/green_mansions_0808_librivox",
+    "audio": {
+     "centroid_hz": 487,
+     "band_energy": {
+      "0-150": 0.215,
+      "150-500": 0.483,
+      "500-2000": 0.274,
+      "2000-6000": 0.026,
+      "6000-22050": 0.002
+     },
+     "flatness": 0.0001,
+     "level_spread_db": 30.4,
+     "onsets_per_sec": 0.73,
+     "stereo_corr": 0.995,
+     "lufs": -20.5
+    },
+    "preview": "research/ia/preview/birds-1.mp3"
+   },
+   {
+    "identifier": "naturesounds-soundtheraphy",
+    "title": "Nature Sounds (Birds, Rain, Water)",
+    "creator": null,
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "downloads": 60296,
+    "file": "Sound Therapy - Sea Storm.mp3",
+    "duration_s": 3600,
+    "url": "https://archive.org/download/naturesounds-soundtheraphy/Sound%20Therapy%20-%20Sea%20Storm.mp3",
+    "page": "https://archive.org/details/naturesounds-soundtheraphy",
+    "audio": {
+     "centroid_hz": 444,
+     "band_energy": {
+      "0-150": 0.477,
+      "150-500": 0.295,
+      "500-2000": 0.183,
+      "2000-6000": 0.04,
+      "6000-22050": 0.004
+     },
+     "flatness": 0.0,
+     "level_spread_db": 19.0,
+     "onsets_per_sec": 0.28,
+     "stereo_corr": 0.57,
+     "lufs": -20.3
+    },
+    "preview": "research/ia/preview/birds-2.mp3"
+   },
+   {
+    "identifier": "mythsgreatlakes_1602_librivox",
+    "title": "Myths and Legends of the Mississippi Valley and the Great Lakes",
+    "creator": "Katharine Berry Judson",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 22942,
+    "file": "mythsgreatlakes_05_judson_128kb.mp3",
+    "duration_s": 2224,
+    "url": "https://archive.org/download/mythsgreatlakes_1602_librivox/mythsgreatlakes_05_judson_128kb.mp3",
+    "page": "https://archive.org/details/mythsgreatlakes_1602_librivox",
+    "audio": {
+     "centroid_hz": 932,
+     "band_energy": {
+      "0-150": 0.035,
+      "150-500": 0.384,
+      "500-2000": 0.493,
+      "2000-6000": 0.08,
+      "6000-22050": 0.008
+     },
+     "flatness": 0.0016,
+     "level_spread_db": 23.7,
+     "onsets_per_sec": 0.6,
+     "stereo_corr": 1.0,
+     "lufs": -22.0
+    },
+    "preview": "research/ia/preview/birds-3.mp3"
+   },
+   {
+    "identifier": "AmericanAdventure",
+    "title": "American Adventure 23 Eps",
+    "creator": null,
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 18330,
+    "file": "Amadv1955-08-11003BuildersOnTheRiver1932.mp3",
+    "duration_s": 1769,
+    "url": "https://archive.org/download/AmericanAdventure/Amadv1955-08-11003BuildersOnTheRiver1932.mp3",
+    "page": "https://archive.org/details/AmericanAdventure",
+    "audio": {
+     "centroid_hz": 440,
+     "band_energy": {
+      "0-150": 0.049,
+      "150-500": 0.692,
+      "500-2000": 0.25,
+      "2000-6000": 0.009,
+      "6000-22050": 0.0
+     },
+     "flatness": 0.0,
+     "level_spread_db": 31.7,
+     "onsets_per_sec": 0.35,
+     "stereo_corr": 1.0,
+     "lufs": -17.1
+    },
+    "preview": "research/ia/preview/birds-4.mp3"
+   }
+  ]
  },
  "waves": {
-  "error": "'response'"
+  "found": 60,
+  "candidates": [
+   {
+    "identifier": "cb018_pirates_1904_librivox",
+    "title": "Coffee Break Collection 18 - Pirates",
+    "creator": "Various",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 199707,
+    "file": "ccb018_11_various_128kb.mp3",
+    "duration_s": 865,
+    "url": "https://archive.org/download/cb018_pirates_1904_librivox/ccb018_11_various_128kb.mp3",
+    "page": "https://archive.org/details/cb018_pirates_1904_librivox",
+    "audio": {
+     "centroid_hz": 1396,
+     "band_energy": {
+      "0-150": 0.0,
+      "150-500": 0.172,
+      "500-2000": 0.665,
+      "2000-6000": 0.124,
+      "6000-22050": 0.039
+     },
+     "flatness": 0.0156,
+     "level_spread_db": 47.1,
+     "onsets_per_sec": 0.83,
+     "stereo_corr": 1.0,
+     "lufs": -24.7
+    },
+    "preview": "research/ia/preview/waves-1.mp3"
+   },
+   {
+    "identifier": "naturesounds-soundtheraphy",
+    "title": "Nature Sounds (Birds, Rain, Water)",
+    "creator": null,
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "downloads": 60296,
+    "file": "Sound Therapy - Sea Storm.mp3",
+    "duration_s": 3600,
+    "url": "https://archive.org/download/naturesounds-soundtheraphy/Sound%20Therapy%20-%20Sea%20Storm.mp3",
+    "page": "https://archive.org/details/naturesounds-soundtheraphy",
+    "audio": {
+     "centroid_hz": 444,
+     "band_energy": {
+      "0-150": 0.477,
+      "150-500": 0.295,
+      "500-2000": 0.183,
+      "2000-6000": 0.04,
+      "6000-22050": 0.004
+     },
+     "flatness": 0.0,
+     "level_spread_db": 19.0,
+     "onsets_per_sec": 0.28,
+     "stereo_corr": 0.57,
+     "lufs": -20.3
+    },
+    "preview": "research/ia/preview/waves-2.mp3"
+   },
+   {
+    "identifier": "HawaiiMediumwaveDxpeditionNovember2010",
+    "title": "Hawaii Mediumwave DXpedition November 2010",
+    "creator": "Stephen P. McGreevy",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "downloads": 17278,
+    "file": "359_USB_NDB_DX_09Dec2017_0940z_SPMcG_Inyo.mp3",
+    "duration_s": 4159,
+    "url": "https://archive.org/download/HawaiiMediumwaveDxpeditionNovember2010/359_USB_NDB_DX_09Dec2017_0940z_SPMcG_Inyo.mp3",
+    "page": "https://archive.org/details/HawaiiMediumwaveDxpeditionNovember2010",
+    "audio": {
+     "centroid_hz": 831,
+     "band_energy": {
+      "0-150": 0.001,
+      "150-500": 0.212,
+      "500-2000": 0.766,
+      "2000-6000": 0.021,
+      "6000-22050": 0.0
+     },
+     "flatness": 0.0,
+     "level_spread_db": 9.8,
+     "onsets_per_sec": 0.42,
+     "stereo_corr": 0.75,
+     "lufs": -22.5
+    },
+    "preview": "research/ia/preview/waves-3.mp3"
+   },
+   {
+    "identifier": "nonfiction062_1901_librivox",
+    "title": "Short Nonfiction Collection, Vol. 062",
+    "creator": "Various",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 14709,
+    "file": "snf062_jamessargent_sa_128kb.mp3",
+    "duration_s": 2205,
+    "url": "https://archive.org/download/nonfiction062_1901_librivox/snf062_jamessargent_sa_128kb.mp3",
+    "page": "https://archive.org/details/nonfiction062_1901_librivox",
+    "audio": {
+     "centroid_hz": 456,
+     "band_energy": {
+      "0-150": 0.02,
+      "150-500": 0.874,
+      "500-2000": 0.081,
+      "2000-6000": 0.011,
+      "6000-22050": 0.013
+     },
+     "flatness": 0.0022,
+     "level_spread_db": 41.0,
+     "onsets_per_sec": 0.77,
+     "stereo_corr": 1.0,
+     "lufs": -22.5
+    },
+    "preview": "research/ia/preview/waves-4.mp3"
+   }
+  ]
  },
  "wind": {
-  "error": "'response'"
+  "found": 24,
+  "candidates": [
+   {
+    "identifier": "master_and_man",
+    "title": "Master and Man",
+    "creator": "Leo Tolstoy",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 150046,
+    "file": "masterandman_06_tolstoy.mp3",
+    "duration_s": 1489,
+    "url": "https://archive.org/download/master_and_man/masterandman_06_tolstoy.mp3",
+    "page": "https://archive.org/details/master_and_man",
+    "audio": {
+     "centroid_hz": 498,
+     "band_energy": {
+      "0-150": 0.252,
+      "150-500": 0.56,
+      "500-2000": 0.146,
+      "2000-6000": 0.033,
+      "6000-22050": 0.008
+     },
+     "flatness": 0.0002,
+     "level_spread_db": 47.1,
+     "onsets_per_sec": 0.85,
+     "stereo_corr": 1.0,
+     "lufs": -19.9
+    },
+    "preview": "research/ia/preview/wind-1.mp3"
+   },
+   {
+    "identifier": "tongues_of_conscience_1602_librivox",
+    "title": "Tongues of Conscience",
+    "creator": "Robert Smythe Hichens",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 105097,
+    "file": "tonguesofconscience_04_hichens_128kb.mp3",
+    "duration_s": 2749,
+    "url": "https://archive.org/download/tongues_of_conscience_1602_librivox/tonguesofconscience_04_hichens_128kb.mp3",
+    "page": "https://archive.org/details/tongues_of_conscience_1602_librivox",
+    "audio": {
+     "centroid_hz": 1386,
+     "band_energy": {
+      "0-150": 0.007,
+      "150-500": 0.67,
+      "500-2000": 0.189,
+      "2000-6000": 0.026,
+      "6000-22050": 0.108
+     },
+     "flatness": 0.013,
+     "level_spread_db": 38.6,
+     "onsets_per_sec": 0.75,
+     "stereo_corr": 1.0,
+     "lufs": -22.0
+    },
+    "preview": "research/ia/preview/wind-2.mp3"
+   },
+   {
+    "identifier": "prairieschoonerprincess_1401_librivox",
+    "title": "A Prairie-Schooner Princess",
+    "creator": "Mary Katherine Maule",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 103127,
+    "file": "prairieschoonerprincess_27_maule_128kb.mp3",
+    "duration_s": 2039,
+    "url": "https://archive.org/download/prairieschoonerprincess_1401_librivox/prairieschoonerprincess_27_maule_128kb.mp3",
+    "page": "https://archive.org/details/prairieschoonerprincess_1401_librivox",
+    "audio": {
+     "centroid_hz": 623,
+     "band_energy": {
+      "0-150": 0.001,
+      "150-500": 0.726,
+      "500-2000": 0.244,
+      "2000-6000": 0.014,
+      "6000-22050": 0.015
+     },
+     "flatness": 0.0031,
+     "level_spread_db": 62.0,
+     "onsets_per_sec": 0.68,
+     "stereo_corr": 1.0,
+     "lufs": -22.8
+    },
+    "preview": "research/ia/preview/wind-3.mp3"
+   },
+   {
+    "identifier": "the_burglar_and_the_blizzard_1902_librivox",
+    "title": "The Burglar and the Blizzard",
+    "creator": "Alice Duer Miller",
+    "license": "http://creativecommons.org/publicdomain/mark/1.0/",
+    "downloads": 68905,
+    "file": "burglarandtheblizzard_02_duermiller_128kb.mp3",
+    "duration_s": 2229,
+    "url": "https://archive.org/download/the_burglar_and_the_blizzard_1902_librivox/burglarandtheblizzard_02_duermiller_128kb.mp3",
+    "page": "https://archive.org/details/the_burglar_and_the_blizzard_1902_librivox",
+    "audio": {
+     "centroid_hz": 604,
+     "band_energy": {
+      "0-150": 0.001,
+      "150-500": 0.554,
+      "500-2000": 0.412,
+      "2000-6000": 0.029,
+      "6000-22050": 0.004
+     },
+     "flatness": 0.0015,
+     "level_spread_db": 59.6,
+     "onsets_per_sec": 0.87,
+     "stereo_corr": 1.0,
+     "lufs": -24.0
+    },
+    "preview": "research/ia/preview/wind-4.mp3"
+   }
+  ]
  }
 }
