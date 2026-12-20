@@ -1,0 +1,26 @@
+{
+ "rain": {
+  "error": "'response'"
+ },
+ "storm": {
+  "error": "'response'"
+ },
+ "stream": {
+  "error": "'response'"
+ },
+ "water": {
+  "error": "'response'"
+ },
+ "fire": {
+  "error": "'response'"
+ },
+ "birds": {
+  "error": "'response'"
+ },
+ "waves": {
+  "error": "'response'"
+ },
+ "wind": {
+  "error": "'response'"
+ }
+}
