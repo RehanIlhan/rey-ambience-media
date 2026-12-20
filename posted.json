@@ -3,13 +3,16 @@
     "venice-rain-calm-01": "oQMQsyZVnkU",
     "venice-rain-v2": "7xHqq3MNLDg (own API, public)",
     "washington-crossing": "tdLdR8-uykk (own API, public)",
-    "death-of-socrates": "VwQNhEEDLrg (own API, public)"
+    "death-of-socrates": "VwQNhEEDLrg (own API, public)",
+    "aristotle-homer": "jbjJEXJPu-E (own API, public)",
+    "karasaki-night-rain": "Yq471p5rlOg (own API, public)"
   },
   "instagram": {
     "venice-rain-calm-01": "18122078645145020",
     "the-harvesters": "18139634725678670",
     "washington-crossing": "17998386390067459",
-    "venice-rain-v2": "18086094569453591"
+    "venice-rain-v2": "18086094569453591",
+    "aristotle-homer": "17922356169519157"
   },
   "tiktok": {
     "venice-rain-calm-01": "posted",
@@ -17,10 +20,14 @@
     "washington-crossing": "submitted 2026-12-19",
     "aristotle-homer": "scheduled 2026-12-20T16:30Z",
     "death-of-socrates": "scheduled 2026-12-21T16:30Z",
-    "venice-rain-v2": "scheduled 2026-12-20T09:30Z"
+    "venice-rain-v2": "scheduled 2026-12-20T09:30Z",
+    "karasaki-night-rain": "scheduled 2026-12-22T09:30Z"
   },
   "queue_note": "YouTube now goes through our own API (yt-upload.yml, public works, 100 uploads/day). Shorts in hook format first.",
   "youtube_long": {
-    "0 venice canaletto": "Y9x8ow--aYU (public, 1h)"
-  }
+    "0 venice canaletto": "Y9x8ow--aYU (public, 1h)",
+    "1 karasaki hiroshige": "-lMCgC0lMOE (public, 1h)",
+    "2 paris pissarro": "a_nktkS6nmQ (public, 1h)"
+  },
+  "pending": "lavoisier story re-rendering (soundscape rounding fix); post to YouTube/IG/TikTok when ready"
 }
