@@ -227,9 +227,11 @@ def main():
     ambient = bool(story.get("ambient"))
 
     # timeline
+    hook = story.get("hook")
+    leads = [0.05 if (hook and k == 0) else LEAD for k in range(len(voice))]
     starts, durs, t = [], [], 0.0
-    for audio, _ in voice:
-        d = LEAD + len(audio) / SR + PAD
+    for k, (audio, _) in enumerate(voice):
+        d = leads[k] + len(audio) / SR + PAD
         starts.append(t)
         durs.append(d)
         t += d - OV
@@ -239,14 +241,15 @@ def main():
     # narration track
     narr = np.zeros(int(total * SR) + SR, np.float32)
     caps = []
-    for (audio, segs), st in zip(voice, starts):
-        i0 = int((st + LEAD) * SR)
+    for k, ((audio, segs), st) in enumerate(zip(voice, starts)):
+        LD = leads[k]
+        i0 = int((st + LD) * SR)
         narr[i0:i0 + len(audio)] += audio
         if ambient:  # whole line on screen for the scene; first one from frame 0
-            caps.append((st + (0.25 if st else 0.0), st + LEAD + len(audio) / SR + PAD - OV * 0.5,
+            caps.append((st + (0.25 if st else 0.0), st + LD + len(audio) / SR + PAD - OV * 0.5,
                          segs[0][0]))
         else:
-            caps += caption_chunks(segs, st + LEAD)
+            caps += caption_chunks(segs, st + LD)
     peak = np.abs(narr).max() or 1
     narr = narr / peak * 0.9
     narr_path = os.path.join(a.outdir, "narration.wav")
@@ -291,6 +294,11 @@ def main():
     credit = text_layer([story["credit"]], font("DejaVuSerif.ttf", 36), ty + 95,
                         fill=(210, 200, 180), stroke=3)
 
+    hook_layer = None
+    if hook:
+        hf = font("DejaVuSans-Bold.ttf", 88)
+        hook_layer = text_layer(wrap(hook.upper(), hf, W - 120), hf, int(H * 0.14),
+                                fill=(255, 222, 70), stroke=8)
     fr = Frames(img, depth, story)
     video_path = os.path.join(a.outdir, "video.mp4")
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo",
@@ -313,13 +321,22 @@ def main():
             f = fr.render(scenes[-1], 1.0)
         if T > total - 1.0:
             f = f * max(0.0, total - T)
+        if hook and T < 0.7:  # fast punch-in on the first frames
+            zf = 1.0 + 0.5 * (1.0 - T / 0.7) ** 3
+            cw, ch = int(W / zf), int(H / zf)
+            x0, y0 = (W - cw) // 2, (H - ch) // 2
+            f = cv2.resize(np.ascontiguousarray(f[y0:y0 + ch, x0:x0 + cw]), (W, H),
+                           interpolation=cv2.INTER_LINEAR)
         f = fr.finish(f, i)
 
         def over(layer, alpha=1.0):
             nonlocal f
             rgb, al = layer
             f = f * (1 - al * alpha) + rgb * al * alpha
-        if T < durs[0]:
+        if hook_layer is not None:
+            if T < durs[0]:
+                over(hook_layer, min(1.0, (durs[0] - T) / 0.4))
+        elif T < durs[0]:
             over(series, min(1.0, T / 0.8, (durs[0] - T) / 0.8))
         if first_full is not None and T >= starts[first_full]:
             al = min(1.0, (T - starts[first_full]) / 1.0)
@@ -332,6 +349,8 @@ def main():
                     cap_cache[txt] = text_layer(lines, cap_font, int(H * (0.62 if ambient else 0.70)))
                 over(cap_cache[txt])
                 break
+        if hook:  # thin progress bar
+            f[H - 14:H - 4, :int(W * T / total)] = (255, 222, 70)
         ff.stdin.write(np.clip(f, 0, 255).astype(np.uint8).tobytes())
         if i % 300 == 0:
             print(f"frame {i}/{nfr}", flush=True)

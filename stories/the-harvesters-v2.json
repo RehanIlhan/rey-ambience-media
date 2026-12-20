@@ -1,0 +1,26 @@
+{
+  "slug": "the-harvesters-v2",
+  "series": "STORIES INSIDE THE OLD MASTERS",
+  "met_id": 435809,
+  "title": "The Harvesters",
+  "credit": "Pieter Bruegel the Elder, 1565 · The Met, CC0",
+  "voice": "bm_george",
+  "lang": "b",
+  "speed": 1.08,
+  "rain_preset": "rain_soft",
+  "hook": "1 of 6 paintings. One vanished.",
+  "scenes": [
+    {"cx": 0.64, "cy": 0.82, "h": 0.26, "zoom": [1.1, 1.0], "pan": [0.0, 0.0], "par": 0.02,
+     "text": "This painting had five siblings. One of them has vanished."},
+    {"cx": 0.8, "cy": 0.78, "h": 0.36, "zoom": [1.0, 1.08], "pan": [0.0, -0.03], "par": 0.02,
+     "text": "1565. Bruegel paints the six seasons for a rich merchant in Antwerp."},
+    {"cx": 0.64, "cy": 0.84, "h": 0.22, "zoom": [1.0, 1.1], "pan": [0.02, 0.0], "par": 0.02,
+     "text": "Look at this man. Noon heat. He is out cold, trousers undone."},
+    {"cx": 0.35, "cy": 0.32, "h": 0.36, "zoom": [1.0, 1.08], "pan": [0.0, 0.03], "par": 0.02,
+     "text": "Behind him, the whole world. Wheat, a church, ships on the sea."},
+    {"type": "full", "zoom": [1.0, 1.05],
+     "text": "Five of the six survive. Three in Vienna. One in Prague. And this one, the only one outside Europe, in New York."},
+    {"type": "full", "zoom": [1.05, 1.09],
+     "text": "The sixth? No one knows where it went. Follow for more."}
+  ]
+}
