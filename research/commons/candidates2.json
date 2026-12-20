@@ -1,0 +1,713 @@
+{
+ "storm": {
+  "found": 13,
+  "candidates": [
+   {
+    "title": "File:Light Rain Distant Thunder July 5th 2016.wav",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Light_Rain_Distant_Thunder_July_5th_2016.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 42295240,
+    "mime": "audio/wav",
+    "license": "CC0",
+    "artist": "https://freesound.org/people/kvgarlic/",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALight_Rain_Distant_Thunder_July_5th_2016.wav",
+    "duration_s": 110,
+    "channels": 2,
+    "sample_rate": 48000,
+    "audio": {
+     "centroid_hz": 1491,
+     "band_energy": {
+      "0-150": 0.047,
+      "150-500": 0.339,
+      "500-2000": 0.361,
+      "2000-6000": 0.227,
+      "6000-22050": 0.026
+     },
+     "flatness": 0.0203,
+     "level_spread_db": 5.0,
+     "onsets_per_sec": 0.25,
+     "stereo_corr": 0.085,
+     "lufs": -29.1
+    },
+    "preview": "research/commons/preview/storm-1.mp3"
+   },
+   {
+    "title": "File:Thunderstorm after hot summer day 17 minutes 02 of 04.ogg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Thunderstorm_after_hot_summer_day_17_minutes_02_of_04.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 7311310,
+    "mime": "application/ogg",
+    "license": "Public domain",
+    "artist": "stephan",
+    "page": "https://commons.wikimedia.org/wiki/File%3AThunderstorm_after_hot_summer_day_17_minutes_02_of_04.ogg",
+    "duration_s": 254,
+    "channels": 0,
+    "sample_rate": 0,
+    "audio": {
+     "centroid_hz": 240,
+     "band_energy": {
+      "0-150": 0.632,
+      "150-500": 0.306,
+      "500-2000": 0.047,
+      "2000-6000": 0.01,
+      "6000-22050": 0.005
+     },
+     "flatness": 0.0008,
+     "level_spread_db": 18.5,
+     "onsets_per_sec": 0.48,
+     "stereo_corr": 0.789,
+     "lufs": -21.5
+    },
+    "preview": "research/commons/preview/storm-2.mp3"
+   },
+   {
+    "title": "File:Thunderstorm after hot summer day 17 minutes 03 of 04.ogg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Thunderstorm_after_hot_summer_day_17_minutes_03_of_04.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 7262874,
+    "mime": "application/ogg",
+    "license": "Public domain",
+    "artist": "stephan",
+    "page": "https://commons.wikimedia.org/wiki/File%3AThunderstorm_after_hot_summer_day_17_minutes_03_of_04.ogg",
+    "duration_s": 254,
+    "channels": 0,
+    "sample_rate": 0,
+    "audio": {
+     "centroid_hz": 201,
+     "band_energy": {
+      "0-150": 0.554,
+      "150-500": 0.384,
+      "500-2000": 0.057,
+      "2000-6000": 0.004,
+      "6000-22050": 0.001
+     },
+     "flatness": 0.0002,
+     "level_spread_db": 21.2,
+     "onsets_per_sec": 0.4,
+     "stereo_corr": 0.8,
+     "lufs": -20.7
+    },
+    "preview": "research/commons/preview/storm-3.mp3"
+   },
+   {
+    "title": "File:Thunderstorm after hot summer day 17 minutes 01 of 04.ogg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Thunderstorm_after_hot_summer_day_17_minutes_01_of_04.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 6866442,
+    "mime": "application/ogg",
+    "license": "Public domain",
+    "artist": "stephan",
+    "page": "https://commons.wikimedia.org/wiki/File%3AThunderstorm_after_hot_summer_day_17_minutes_01_of_04.ogg",
+    "duration_s": 254,
+    "channels": 0,
+    "sample_rate": 0,
+    "audio": {
+     "centroid_hz": 1640,
+     "band_energy": {
+      "0-150": 0.41,
+      "150-500": 0.198,
+      "500-2000": 0.151,
+      "2000-6000": 0.149,
+      "6000-22050": 0.092
+     },
+     "flatness": 0.0105,
+     "level_spread_db": 5.0,
+     "onsets_per_sec": 0.43,
+     "stereo_corr": 0.672,
+     "lufs": -28.2
+    },
+    "preview": "research/commons/preview/storm-4.mp3"
+   }
+  ]
+ },
+ "stream": {
+  "found": 24,
+  "candidates": [
+   {
+    "title": "File:OPINION- Lozman v. City of Riviera Beach, Florida (Case 11-626) - Admissions to the Bar - ARGUMENTS- Levin v. United States (Case 11-1351) - Koontz v. St. Johns River Water Manageme - DPLA - 437686d7661f173d1a17521356029128.mp3",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/OPINION-_Lozman_v._City_of_Riviera_Beach%2C_Florida_%28Case_11-626%29_-_Admissions_to_the_Bar_-_ARGUMENTS-_Levin_v._United_States_%28Case_11-1351%29_-_Koontz_v._St._Johns_River_Water_Manageme_-_DPLA_-_437686d7661f173d1a17521356029128.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 124901888,
+    "mime": "audio/mpeg",
+    "license": "Public domain",
+    "artist": "Supreme Court of the United States. Office of the Marshal. 1867",
+    "page": "https://commons.wikimedia.org/wiki/File%3AOPINION-_Lozman_v._City_of_Riviera_Beach%2C_Florida_%28Case_11-626%29_-_Admissions_to_the_Bar_-_ARGUMENTS-_Levin_v._United_States_%28Case_11-1351%29_-_Koontz_v._St._Johns_River_Water_Manageme_-_DPLA_-_437686d7661f173d1a17521356029128.mp3",
+    "duration_s": 7806,
+    "channels": 1,
+    "sample_rate": 48000,
+    "audio": {
+     "centroid_hz": 757,
+     "band_energy": {
+      "0-150": 0.046,
+      "150-500": 0.593,
+      "500-2000": 0.299,
+      "2000-6000": 0.041,
+      "6000-22050": 0.02
+     },
+     "flatness": 0.0192,
+     "level_spread_db": 55.5,
+     "onsets_per_sec": 0.82,
+     "stereo_corr": 1.0,
+     "lufs": -20.1
+    },
+    "preview": "research/commons/preview/stream-1.mp3"
+   },
+   {
+    "title": "File:CC0-CH - Gara Guly - Die Botschaft - The Message - James Brooks - Anker-9911-06965.flac",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/CC0-CH_-_Gara_Guly_-_Die_Botschaft_-_The_Message_-_James_Brooks_-_Anker-9911-06965.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 95013448,
+    "mime": "audio/x-flac",
+    "license": "Public domain",
+    "artist": "",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACC0-CH_-_Gara_Guly_-_Die_Botschaft_-_The_Message_-_James_Brooks_-_Anker-9911-06965.flac",
+    "duration_s": 179,
+    "channels": 2,
+    "sample_rate": 192000,
+    "audio": {
+     "centroid_hz": 614,
+     "band_energy": {
+      "0-150": 0.012,
+      "150-500": 0.624,
+      "500-2000": 0.347,
+      "2000-6000": 0.016,
+      "6000-22050": 0.001
+     },
+     "flatness": 0.0017,
+     "level_spread_db": 11.8,
+     "onsets_per_sec": 0.43,
+     "stereo_corr": 0.93,
+     "lufs": -28.6
+    },
+    "preview": "research/commons/preview/stream-2.mp3"
+   },
+   {
+    "title": "File:YaronBrookBerkeley24Nov2008.ogg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/YaronBrookBerkeley24Nov2008.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 51381253,
+    "mime": "application/ogg",
+    "license": "Public domain",
+    "artist": "BerkeleySpeech",
+    "page": "https://commons.wikimedia.org/wiki/File%3AYaronBrookBerkeley24Nov2008.ogg",
+    "duration_s": 6906,
+    "channels": 2,
+    "sample_rate": 44100,
+    "audio": {
+     "centroid_hz": 1486,
+     "band_energy": {
+      "0-150": 0.01,
+      "150-500": 0.205,
+      "500-2000": 0.499,
+      "2000-6000": 0.28,
+      "6000-22050": 0.006
+     },
+     "flatness": 0.0058,
+     "level_spread_db": 24.0,
+     "onsets_per_sec": 0.23,
+     "stereo_corr": 0.977,
+     "lufs": -18.2
+    },
+    "preview": "research/commons/preview/stream-3.mp3"
+   },
+   {
+    "title": "File:Audio Recording of President Clinton's Remarks in Battle Creek, Michigan - DPLA - 96e386118c9687dee9ba7f7c2637d870.mp3",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Audio_Recording_of_President_Clinton%27s_Remarks_in_Battle_Creek%2C_Michigan_-_DPLA_-_96e386118c9687dee9ba7f7c2637d870.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 37550592,
+    "mime": "audio/mpeg",
+    "license": "Public domain",
+    "artist": "Department of Defense. Defense Information Systems Agency. White House Communications Agency. 6/25/1991",
+    "page": "https://commons.wikimedia.org/wiki/File%3AAudio_Recording_of_President_Clinton%27s_Remarks_in_Battle_Creek%2C_Michigan_-_DPLA_-_96e386118c9687dee9ba7f7c2637d870.mp3",
+    "duration_s": 2347,
+    "channels": 2,
+    "sample_rate": 48000,
+    "audio": {
+     "centroid_hz": 1131,
+     "band_energy": {
+      "0-150": 0.005,
+      "150-500": 0.245,
+      "500-2000": 0.641,
+      "2000-6000": 0.097,
+      "6000-22050": 0.012
+     },
+     "flatness": 0.0006,
+     "level_spread_db": 28.5,
+     "onsets_per_sec": 0.67,
+     "stereo_corr": 1.0,
+     "lufs": -15.9
+    },
+    "preview": "research/commons/preview/stream-4.mp3"
+   }
+  ]
+ },
+ "water": {
+  "found": 8,
+  "candidates": [
+   {
+    "title": "File:Remarks by President Ronald Reagan during GOP rally. Fountain Square in Cincinnati, Ohio - DPLA - 7a014593b9f6708e9ee27a31774a89a4.mp3",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Remarks_by_President_Ronald_Reagan_during_GOP_rally._Fountain_Square_in_Cincinnati%2C_Ohio_-_DPLA_-_7a014593b9f6708e9ee27a31774a89a4.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 45688270,
+    "mime": "audio/mpeg",
+    "license": "Public domain",
+    "artist": "Department of Defense. Defense Communications Agency. White House Communications Agency. 1962-6/25/1991",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARemarks_by_President_Ronald_Reagan_during_GOP_rally._Fountain_Square_in_Cincinnati%2C_Ohio_-_DPLA_-_7a014593b9f6708e9ee27a31774a89a4.mp3",
+    "duration_s": 2855,
+    "channels": 2,
+    "sample_rate": 44100,
+    "audio": {
+     "centroid_hz": 1094,
+     "band_energy": {
+      "0-150": 0.001,
+      "150-500": 0.129,
+      "500-2000": 0.745,
+      "2000-6000": 0.12,
+      "6000-22050": 0.005
+     },
+     "flatness": 0.0013,
+     "level_spread_db": 24.8,
+     "onsets_per_sec": 0.55,
+     "stereo_corr": -0.962,
+     "lufs": -26.0
+    },
+    "preview": "research/commons/preview/water-1.mp3"
+   },
+   {
+    "title": "File:Remarks by President Ronald Reagan during Reagan-Bush rally. Mile Square Park in Fountain Valley, California - DPLA - 606c2ae8427c3d36e40d9068d579308c.mp3",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Remarks_by_President_Ronald_Reagan_during_Reagan-Bush_rally._Mile_Square_Park_in_Fountain_Valley%2C_California_-_DPLA_-_606c2ae8427c3d36e40d9068d579308c.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 32263421,
+    "mime": "audio/mpeg",
+    "license": "Public domain",
+    "artist": "Department of Defense. Defense Communications Agency. White House Communications Agency. 1962-6/25/1991",
+    "page": "https://commons.wikimedia.org/wiki/File%3ARemarks_by_President_Ronald_Reagan_during_Reagan-Bush_rally._Mile_Square_Park_in_Fountain_Valley%2C_California_-_DPLA_-_606c2ae8427c3d36e40d9068d579308c.mp3",
+    "duration_s": 2016,
+    "channels": 2,
+    "sample_rate": 44100,
+    "audio": {
+     "centroid_hz": 1595,
+     "band_energy": {
+      "0-150": 0.015,
+      "150-500": 0.212,
+      "500-2000": 0.498,
+      "2000-6000": 0.249,
+      "6000-22050": 0.026
+     },
+     "flatness": 0.0081,
+     "level_spread_db": 28.4,
+     "onsets_per_sec": 0.87,
+     "stereo_corr": -0.999,
+     "lufs": -18.3
+    },
+    "preview": "research/commons/preview/water-2.mp3"
+   },
+   {
+    "title": "File:FountainsOfRome (complete).ogg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/FountainsOfRome_%28complete%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 9673108,
+    "mime": "application/ogg",
+    "license": "Public domain",
+    "artist": "The New York Philharmonic\n\nJohn Barbirolli",
+    "page": "https://commons.wikimedia.org/wiki/File%3AFountainsOfRome_%28complete%29.ogg",
+    "duration_s": 902,
+    "channels": 2,
+    "sample_rate": 44100,
+    "audio": {
+     "centroid_hz": 936,
+     "band_energy": {
+      "0-150": 0.044,
+      "150-500": 0.438,
+      "500-2000": 0.411,
+      "2000-6000": 0.102,
+      "6000-22050": 0.005
+     },
+     "flatness": 0.0012,
+     "level_spread_db": 9.0,
+     "onsets_per_sec": 0.37,
+     "stereo_corr": 0.999,
+     "lufs": -10.0
+    },
+    "preview": "research/commons/preview/water-3.mp3"
+   },
+   {
+    "title": "File:Chopin - 12 Études, Op. 10 - No. 1 in C major 'Waterfall' (Edward Neeman).flac",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Chopin_-_12_%C3%89tudes%2C_Op._10_-_No._1_in_C_major_%27Waterfall%27_%28Edward_Neeman%29.flac?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 7414962,
+    "mime": "audio/flac",
+    "license": "Public domain",
+    "artist": "Frédéric Chopin",
+    "page": "https://commons.wikimedia.org/wiki/File%3AChopin_-_12_%C3%89tudes%2C_Op._10_-_No._1_in_C_major_%27Waterfall%27_%28Edward_Neeman%29.flac",
+    "duration_s": 111,
+    "channels": 2,
+    "sample_rate": 48000,
+    "audio": {
+     "centroid_hz": 466,
+     "band_energy": {
+      "0-150": 0.056,
+      "150-500": 0.608,
+      "500-2000": 0.33,
+      "2000-6000": 0.006,
+      "6000-22050": 0.0
+     },
+     "flatness": 0.0,
+     "level_spread_db": 9.0,
+     "onsets_per_sec": 0.68,
+     "stereo_corr": 0.179,
+     "lufs": -18.7
+    },
+    "preview": "research/commons/preview/water-4.mp3"
+   }
+  ]
+ },
+ "fire": {
+  "found": 4,
+  "candidates": [
+   {
+    "title": "File:Purrple Cat - Cozy Fireplace.ogg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Purrple_Cat_-_Cozy_Fireplace.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 3901227,
+    "mime": "application/ogg",
+    "license": "CC BY 4.0",
+    "artist": "Purrplecat",
+    "page": "https://commons.wikimedia.org/wiki/File%3APurrple_Cat_-_Cozy_Fireplace.ogg",
+    "duration_s": 112,
+    "channels": 2,
+    "sample_rate": 44100,
+    "audio": {
+     "centroid_hz": 226,
+     "band_energy": {
+      "0-150": 0.709,
+      "150-500": 0.175,
+      "500-2000": 0.115,
+      "2000-6000": 0.001,
+      "6000-22050": 0.0
+     },
+     "flatness": 0.0002,
+     "level_spread_db": 21.0,
+     "onsets_per_sec": 0.78,
+     "stereo_corr": 0.931,
+     "lufs": -14.6
+    },
+    "preview": "research/commons/preview/fire-1.mp3"
+   },
+   {
+    "title": "File:Bones breaking wood fire ice crackling.ogg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Bones_breaking_wood_fire_ice_crackling.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 2401748,
+    "mime": "application/ogg",
+    "license": "Public domain",
+    "artist": "stephan",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABones_breaking_wood_fire_ice_crackling.ogg",
+    "duration_s": 74,
+    "channels": 0,
+    "sample_rate": 0,
+    "audio": {
+     "centroid_hz": 2701,
+     "band_energy": {
+      "0-150": 0.187,
+      "150-500": 0.026,
+      "500-2000": 0.286,
+      "2000-6000": 0.392,
+      "6000-22050": 0.11
+     },
+     "flatness": 0.0562,
+     "level_spread_db": 23.0,
+     "onsets_per_sec": 0.72,
+     "stereo_corr": 1.0,
+     "lufs": -22.9
+    },
+    "preview": "research/commons/preview/fire-2.mp3"
+   },
+   {
+    "title": "File:Campfire sound ambience.ogg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Campfire_sound_ambience.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 554608,
+    "mime": "application/ogg",
+    "license": "CC BY 3.0",
+    "artist": "Glaneur de sons",
+    "page": "https://commons.wikimedia.org/wiki/File%3ACampfire_sound_ambience.ogg",
+    "duration_s": 60,
+    "channels": 1,
+    "sample_rate": 48000,
+    "audio": {
+     "centroid_hz": 5254,
+     "band_energy": {
+      "0-150": 0.139,
+      "150-500": 0.16,
+      "500-2000": 0.066,
+      "2000-6000": 0.175,
+      "6000-22050": 0.461
+     },
+     "flatness": 0.3001,
+     "level_spread_db": 28.5,
+     "onsets_per_sec": 0.85,
+     "stereo_corr": 1.0,
+     "lufs": -42.7
+    },
+    "preview": "research/commons/preview/fire-3.mp3"
+   }
+  ]
+ },
+ "birds": {
+  "found": 11,
+  "candidates": [
+   {
+    "title": "File:Birds Perungalathur Reserved Forest.wav",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Birds_Perungalathur_Reserved_Forest.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 23909516,
+    "mime": "audio/wav",
+    "license": "CC BY 4.0",
+    "artist": "Mk170101",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABirds_Perungalathur_Reserved_Forest.wav",
+    "duration_s": 125,
+    "channels": 2,
+    "sample_rate": 48000,
+    "audio": {
+     "centroid_hz": 5530,
+     "band_energy": {
+      "0-150": 0.001,
+      "150-500": 0.003,
+      "500-2000": 0.04,
+      "2000-6000": 0.5,
+      "6000-22050": 0.456
+     },
+     "flatness": 0.0835,
+     "level_spread_db": 5.3,
+     "onsets_per_sec": 0.33,
+     "stereo_corr": 0.259,
+     "lufs": -45.8
+    },
+    "preview": "research/commons/preview/birds-1.mp3"
+   },
+   {
+    "title": "File:Dawn chorus at Glencairnie big bungalow Craigmore DM.ogg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Dawn_chorus_at_Glencairnie_big_bungalow_Craigmore_DM.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 4512459,
+    "mime": "application/ogg",
+    "license": "CC BY 4.0",
+    "artist": "DivyaCM",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADawn_chorus_at_Glencairnie_big_bungalow_Craigmore_DM.ogg",
+    "duration_s": 484,
+    "channels": 2,
+    "sample_rate": 44100,
+    "audio": {
+     "centroid_hz": 2987,
+     "band_energy": {
+      "0-150": 0.003,
+      "150-500": 0.003,
+      "500-2000": 0.077,
+      "2000-6000": 0.908,
+      "6000-22050": 0.009
+     },
+     "flatness": 0.0013,
+     "level_spread_db": 12.0,
+     "onsets_per_sec": 0.53,
+     "stereo_corr": 1.0,
+     "lufs": -32.8
+    },
+    "preview": "research/commons/preview/birds-2.mp3"
+   },
+   {
+    "title": "File:Domesticated budgerigars birdsong 02.ogg.mp3",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Domesticated_budgerigars_birdsong_02.ogg.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 1143056,
+    "mime": "audio/mpeg",
+    "license": "CC BY 4.0",
+    "artist": "Pyb",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADomesticated_budgerigars_birdsong_02.ogg.mp3",
+    "duration_s": 71,
+    "channels": 2,
+    "sample_rate": 44100,
+    "audio": {
+     "centroid_hz": 4787,
+     "band_energy": {
+      "0-150": 0.005,
+      "150-500": 0.002,
+      "500-2000": 0.016,
+      "2000-6000": 0.783,
+      "6000-22050": 0.194
+     },
+     "flatness": 0.0032,
+     "level_spread_db": 32.8,
+     "onsets_per_sec": 0.62,
+     "stereo_corr": -0.017,
+     "lufs": -27.0
+    },
+    "preview": "research/commons/preview/birds-3.mp3"
+   },
+   {
+    "title": "File:Birdsong volga st.ogg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Birdsong_volga_st.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 873118,
+    "mime": "application/ogg",
+    "license": "CC BY 4.0",
+    "artist": "CopperAlchemy",
+    "page": "https://commons.wikimedia.org/wiki/File%3ABirdsong_volga_st.ogg",
+    "duration_s": 54,
+    "channels": 2,
+    "sample_rate": 44100,
+    "audio": {
+     "centroid_hz": 2662,
+     "band_energy": {
+      "0-150": 0.066,
+      "150-500": 0.033,
+      "500-2000": 0.036,
+      "2000-6000": 0.841,
+      "6000-22050": 0.023
+     },
+     "flatness": 0.0075,
+     "level_spread_db": 15.5,
+     "onsets_per_sec": 0.49,
+     "stereo_corr": 0.642,
+     "lufs": -40.3
+    },
+    "preview": "research/commons/preview/birds-4.mp3"
+   }
+  ]
+ },
+ "waves": {
+  "found": 5,
+  "candidates": [
+   {
+    "title": "File:Life on the Ocean Wave.wav",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Life_on_the_Ocean_Wave.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 11125560,
+    "mime": "audio/wav",
+    "license": "Public domain",
+    "artist": "U.S. Merchant Marine Academy Band",
+    "page": "https://commons.wikimedia.org/wiki/File%3ALife_on_the_Ocean_Wave.wav",
+    "duration_s": 58,
+    "channels": 1,
+    "sample_rate": 96000,
+    "audio": {
+     "centroid_hz": 1391,
+     "band_energy": {
+      "0-150": 0.04,
+      "150-500": 0.273,
+      "500-2000": 0.505,
+      "2000-6000": 0.149,
+      "6000-22050": 0.032
+     },
+     "flatness": 0.0283,
+     "level_spread_db": 11.2,
+     "onsets_per_sec": 0.78,
+     "stereo_corr": 1.0,
+     "lufs": -19.5
+    },
+    "preview": "research/commons/preview/waves-1.mp3"
+   },
+   {
+    "title": "File:Milch of source - 02 - Typhoon Loves Surfing Circus.ogg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Milch_of_source_-_02_-_Typhoon_Loves_Surfing_Circus.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 5641555,
+    "mime": "application/ogg",
+    "license": "CC BY 4.0",
+    "artist": "milch of source",
+    "page": "https://commons.wikimedia.org/wiki/File%3AMilch_of_source_-_02_-_Typhoon_Loves_Surfing_Circus.ogg",
+    "duration_s": 267,
+    "channels": 2,
+    "sample_rate": 44100,
+    "audio": {
+     "centroid_hz": 631,
+     "band_energy": {
+      "0-150": 0.604,
+      "150-500": 0.178,
+      "500-2000": 0.14,
+      "2000-6000": 0.055,
+      "6000-22050": 0.023
+     },
+     "flatness": 0.0169,
+     "level_spread_db": 7.3,
+     "onsets_per_sec": 0.67,
+     "stereo_corr": 0.872,
+     "lufs": -5.9
+    },
+    "preview": "research/commons/preview/waves-2.mp3"
+   },
+   {
+    "title": "File:Komiku - 08 - Surfing.ogg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Komiku_-_08_-_Surfing.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 2421918,
+    "mime": "application/ogg",
+    "license": "CC0",
+    "artist": "Komiku",
+    "page": "https://commons.wikimedia.org/wiki/File%3AKomiku_-_08_-_Surfing.ogg",
+    "duration_s": 99,
+    "channels": 2,
+    "sample_rate": 44100,
+    "audio": {
+     "centroid_hz": 1445,
+     "band_energy": {
+      "0-150": 0.374,
+      "150-500": 0.241,
+      "500-2000": 0.227,
+      "2000-6000": 0.07,
+      "6000-22050": 0.088
+     },
+     "flatness": 0.0305,
+     "level_spread_db": 13.8,
+     "onsets_per_sec": 0.58,
+     "stereo_corr": 0.87,
+     "lufs": -14.2
+    },
+    "preview": "research/commons/preview/waves-3.mp3"
+   },
+   {
+    "title": "File:Komiku - 05 - Surfing.ogg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Komiku_-_05_-_Surfing.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 2421909,
+    "mime": "application/ogg",
+    "license": "CC0",
+    "artist": "Komiku",
+    "page": "https://commons.wikimedia.org/wiki/File%3AKomiku_-_05_-_Surfing.ogg",
+    "duration_s": 99,
+    "channels": 2,
+    "sample_rate": 44100,
+    "audio": {
+     "centroid_hz": 1445,
+     "band_energy": {
+      "0-150": 0.374,
+      "150-500": 0.241,
+      "500-2000": 0.227,
+      "2000-6000": 0.07,
+      "6000-22050": 0.088
+     },
+     "flatness": 0.0305,
+     "level_spread_db": 13.8,
+     "onsets_per_sec": 0.58,
+     "stereo_corr": 0.87,
+     "lufs": -14.2
+    },
+    "preview": "research/commons/preview/waves-4.mp3"
+   }
+  ]
+ },
+ "wind": {
+  "found": 2,
+  "candidates": [
+   {
+    "title": "File:Daniel Birch - 03 - Trees In The Wind.ogg",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Daniel_Birch_-_03_-_Trees_In_The_Wind.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "size": 1734240,
+    "mime": "application/ogg",
+    "license": "CC BY 4.0",
+    "artist": "Daniel Birch",
+    "page": "https://commons.wikimedia.org/wiki/File%3ADaniel_Birch_-_03_-_Trees_In_The_Wind.ogg",
+    "duration_s": 95,
+    "channels": 2,
+    "sample_rate": 44100,
+    "audio": {
+     "centroid_hz": 268,
+     "band_energy": {
+      "0-150": 0.392,
+      "150-500": 0.491,
+      "500-2000": 0.118,
+      "2000-6000": 0.0,
+      "6000-22050": 0.0
+     },
+     "flatness": 0.0,
+     "level_spread_db": 15.0,
+     "onsets_per_sec": 0.42,
+     "stereo_corr": 0.533,
+     "lufs": -15.6
+    },
+    "preview": "research/commons/preview/wind-1.mp3"
+   }
+  ]
+ },
+ "rain": {
+  "found": 0,
+  "candidates": []
+ }
+}
