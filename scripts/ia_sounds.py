@@ -29,12 +29,15 @@ def main():
     os.makedirs(f"{OUT}/preview", exist_ok=True)
     rep = {}
     for key, q in Q.items():
-        query = f"({q}) AND mediatype:audio AND (licenseurl:*publicdomain* OR licenseurl:*zero* OR licenseurl:*licenses/by/*)"
+        query = f"({q}) AND mediatype:audio AND licenseurl:[* TO *]"
         url = "https://archive.org/advancedsearch.php?" + urllib.parse.urlencode(
             [("q", query), ("fl[]", "identifier"), ("fl[]", "title"), ("fl[]", "licenseurl"), ("fl[]", "creator"),
-             ("fl[]", "downloads"), ("sort[]", "downloads desc"), ("rows", "40"), ("output", "json")])
+             ("fl[]", "downloads"), ("sort[]", "downloads desc"), ("rows", "150"), ("output", "json")])
         try:
-            docs = j(url)["response"]["docs"]
+            resp = j(url)
+            if "response" not in resp:
+                print(key, "bad response", str(resp)[:400]); rep[key] = {"error": str(resp)[:400]}; continue
+            docs = resp["response"]["docs"]
         except Exception as ex:
             rep[key] = {"error": str(ex)}; continue
         docs = [d for d in docs if lic_ok(d.get("licenseurl")) and not re.search(r"music|podcast|episode|radio|song|album|remix|ambient music", str(d.get("title")), re.I)]
