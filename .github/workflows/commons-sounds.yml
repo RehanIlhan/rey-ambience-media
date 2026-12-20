@@ -1,0 +1,25 @@
+name: Find real field recordings (Wikimedia Commons)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Search and analyse
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+          pip install -q numpy scipy
+          python3 scripts/commons_sounds.py
+      - name: Commit results
+        run: |
+          git config user.name "rain-bot"; git config user.email "actions@users.noreply.github.com"
+          git add research
+          git commit -m "Commons field recording candidates" || exit 0
+          git pull --rebase -q && git push
