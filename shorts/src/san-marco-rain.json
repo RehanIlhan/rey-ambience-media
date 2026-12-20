@@ -1,0 +1,27 @@
+{
+  "slug": "san-marco-rain",
+  "series": "RAIN IN OLD MASTERS",
+  "ambient": true,
+  "met_id": 436597,
+  "crop": [0.012, 0.012, 0.985, 0.985],
+  "title": "Piazza San Marco",
+  "credit": "Francesco Guardi, late 1760s · The Met, CC0",
+  "rain_preset": "rain_calm",
+  "hook": "This tower fell in 1902",
+  "scenes": [
+    {"dur": 2.8, "cx": 0.48, "cy": 0.55, "h": 0.34, "zoom": [1.0, 1.1], "pan": [0.0, 0.0], "par": 0.02,
+     "text": "Listen: rain on St Mark's Square, 1760s."},
+    {"dur": 3.0, "cx": 0.42, "cy": 0.82, "h": 0.28, "zoom": [1.0, 1.08], "pan": [0.03, 0.0], "par": 0.02,
+     "text": "No engines. Only footsteps and rain."},
+    {"dur": 3.2, "cx": 0.33, "cy": 0.7, "h": 0.3, "zoom": [1.05, 1.0], "pan": [0.03, 0.0], "par": 0.02,
+     "text": "St Mark's Basilica, almost 700 years old even then."},
+    {"dur": 3.4, "cx": 0.48, "cy": 0.5, "h": 0.5, "zoom": [1.0, 1.08], "pan": [0.0, -0.03], "par": 0.018,
+     "text": "In 1902 the bell tower collapsed in minutes."},
+    {"dur": 3.2, "cx": 0.48, "cy": 0.6, "h": 0.42, "zoom": [1.06, 1.0], "pan": [0.0, 0.02], "par": 0.02,
+     "text": "No one was killed. Only the caretaker's cat."},
+    {"dur": 3.2, "cx": 0.78, "cy": 0.7, "h": 0.4, "zoom": [1.0, 1.08], "pan": [-0.04, 0.0], "par": 0.02,
+     "text": "Venice rebuilt it exactly as it was, where it was."},
+    {"dur": 3.4, "type": "full", "zoom": [1.0, 1.05],
+     "text": "Close your eyes. The full hour of rain is on the channel."}
+  ]
+}

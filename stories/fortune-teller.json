@@ -1,0 +1,26 @@
+{
+  "slug": "fortune-teller",
+  "series": "STORIES INSIDE THE OLD MASTERS",
+  "met_id": 436838,
+  "title": "The Fortune-Teller",
+  "credit": "Georges de La Tour, probably 1630s · The Met, CC0",
+  "voice": "bm_george",
+  "lang": "b",
+  "speed": 1.08,
+  "rain_preset": "rain_soft",
+  "hook": "He's being robbed. Spot how.",
+  "scenes": [
+    {"cx": 0.37, "cy": 0.22, "h": 0.24, "zoom": [1.1, 1.0], "pan": [0.0, 0.0], "par": 0.02,
+     "text": "This young man is being robbed right now. Can you see how?"},
+    {"cx": 0.63, "cy": 0.45, "h": 0.36, "zoom": [1.0, 1.08], "pan": [-0.03, 0.0], "par": 0.02,
+     "text": "The old fortune teller keeps him busy. He even pays her a coin."},
+    {"cx": 0.24, "cy": 0.66, "h": 0.3, "zoom": [1.0, 1.1], "pan": [0.02, 0.0], "par": 0.02,
+     "text": "Behind him, a hand slips into his pocket."},
+    {"cx": 0.6, "cy": 0.76, "h": 0.28, "zoom": [1.0, 1.1], "pan": [0.0, -0.02], "par": 0.02,
+     "text": "On his other side, a girl quietly cuts the gold medal off his chain."},
+    {"cx": 0.55, "cy": 0.22, "h": 0.26, "zoom": [1.05, 1.0], "pan": [0.0, 0.0], "par": 0.02,
+     "text": "And look at her eyes. She is watching him, not the old woman."},
+    {"type": "full", "zoom": [1.0, 1.06],
+     "text": "Everyone is watching him. He is watching no one. Did you spot it? Follow for more."}
+  ]
+}
