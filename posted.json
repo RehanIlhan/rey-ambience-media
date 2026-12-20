@@ -6,7 +6,8 @@
     "death-of-socrates": "VwQNhEEDLrg (own API, public)",
     "aristotle-homer": "jbjJEXJPu-E (own API, public)",
     "karasaki-night-rain": "Yq471p5rlOg (own API, public)",
-    "lavoisier": "z5NUYCgRgHA (public, API)"
+    "lavoisier": "z5NUYCgRgHA (public, API)",
+    "the-harvesters-v2": "CftC5mLwXi4 (public, hook format, thumbnail)"
   },
   "instagram": {
     "venice-rain-calm-01": "18122078645145020",
@@ -24,13 +25,14 @@
     "death-of-socrates": "scheduled 2026-12-21T16:30Z",
     "venice-rain-v2": "scheduled 2026-12-20T09:30Z",
     "karasaki-night-rain": "scheduled 2026-12-22T09:30Z",
-    "lavoisier": "scheduled 2026-12-23T16:30Z"
+    "lavoisier": "scheduled 2026-12-23T16:30Z",
+    "the-harvesters-v2": "scheduled 2026-12-24T16:30Z"
   },
   "queue_note": "YouTube now goes through our own API (yt-upload.yml, public works, 100 uploads/day). Shorts in hook format first.",
   "youtube_long": {
-    "0 venice canaletto": "Y9x8ow--aYU FAILED: 'Video too long' (channel not phone-verified, 15 min limit)",
-    "1 karasaki hiroshige": "-lMCgC0lMOE FAILED: 'Video too long'",
-    "2 paris pissarro": "a_nktkS6nmQ FAILED: 'Video too long'"
+    "0 venice canaletto": "x0soz60emrw (public, 1h, thumbnail)",
+    "1 lake biwa hiroshige": "2A5eO7Sylh8 (public, 1h, thumbnail)",
+    "2 paris pissarro": "neH4-MAMZko (public, 1h)"
   },
-  "youtube_long_status": "PAUSED until Rey phone-verifies the Rain channel (youtube.com/verify). Then re-upload index 0,1,2 and continue."
+  "youtube_long_status": "ACTIVE (channel verified 2026-12-20). Old failed ids Y9x8ow--aYU, -lMCgC0lMOE, a_nktkS6nmQ can be deleted in Studio."
 }
