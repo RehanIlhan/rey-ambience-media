@@ -7,7 +7,8 @@
     "aristotle-homer": "jbjJEXJPu-E (own API, public)",
     "karasaki-night-rain": "Yq471p5rlOg (own API, public)",
     "lavoisier": "z5NUYCgRgHA (public, API)",
-    "the-harvesters-v2": "CftC5mLwXi4 (public, hook format, thumbnail)"
+    "the-harvesters-v2": "CftC5mLwXi4 (public, hook format, thumbnail)",
+    "san-marco-rain": "32yctkvlQgI (public, thumbnail pending 429)"
   },
   "instagram": {
     "venice-rain-calm-01": "18122078645145020",
@@ -15,7 +16,8 @@
     "washington-crossing": "17998386390067459",
     "venice-rain-v2": "18086094569453591",
     "aristotle-homer": "17922356169519157",
-    "lavoisier": "sent 2026-12-20 ~09:00Z via Windsor (timed out; VERIFY with get_data before any retry)"
+    "lavoisier": "sent 2026-12-20 ~09:00Z via Windsor (timed out; VERIFY with get_data before any retry)",
+    "the-harvesters-v2": "18501369754112131 (posted 2026-12-20 21:0xZ) DUPLICATE of the-harvesters, same painting"
   },
   "tiktok": {
     "venice-rain-calm-01": "posted",
@@ -26,7 +28,9 @@
     "venice-rain-v2": "scheduled 2026-12-20T09:30Z",
     "karasaki-night-rain": "scheduled 2026-12-22T09:30Z",
     "lavoisier": "scheduled 2026-12-23T16:30Z",
-    "the-harvesters-v2": "scheduled 2026-12-24T16:30Z"
+    "the-harvesters-v2": "cancelled 2026-12-20 (duplicate of the-harvesters)",
+    "fortune-teller": "scheduled 2026-12-21T09:30Z",
+    "san-marco-rain": "scheduled 2026-12-25T09:30Z"
   },
   "queue_note": "YouTube now goes through our own API (yt-upload.yml, public works, 100 uploads/day). Shorts in hook format first.",
   "youtube_long": {
@@ -34,5 +38,6 @@
     "1 lake biwa hiroshige": "2A5eO7Sylh8 (public, 1h, thumbnail)",
     "2 paris pissarro": "neH4-MAMZko (public, 1h) THUMBNAIL MISSING - retry thumb-set pairs neH4-MAMZko=long:2 (429 rate limit on 2026-12-20)"
   },
-  "youtube_long_status": "ACTIVE (channel verified 2026-12-20). Old failed ids Y9x8ow--aYU, -lMCgC0lMOE, a_nktkS6nmQ can be deleted in Studio."
+  "youtube_long_status": "ACTIVE (channel verified 2026-12-20). Old failed ids Y9x8ow--aYU, -lMCgC0lMOE, a_nktkS6nmQ can be deleted in Studio.",
+  "youtube_pending": "fortune-teller upload failed HTTP 400 on 2026-12-20 (likely daily upload limit); retry next run"
 }
