@@ -92,7 +92,17 @@ if __name__ == "__main__":
     if len(sys.argv) not in (3, 4):
         sys.exit(__doc__)
     with open(sys.argv[2], encoding="utf-8") as f:
-        vid, privacy = upload(sys.argv[1], json.load(f))
+        meta = json.load(f)
+    try:
+        vid, privacy = upload(sys.argv[1], meta)
+    except urllib.error.HTTPError as e:
+        body = e.read().decode("utf-8", "replace")
+        if e.code in (400, 403) and ("uploadLimitExceeded" in body or "quotaExceeded" in body):
+            # daily YouTube limit: not a bug, so stop cleanly instead of failing the run
+            print("UPLOAD LIMIT REACHED (daily YouTube limit) - retry tomorrow:", body[:300])
+            sys.exit(0)
+        print(f"UPLOAD FAILED {e.code}: {body[:800]}")
+        raise
     print(f"https://youtu.be/{vid} ({privacy})")
     if len(sys.argv) == 4:
         print(set_thumbnail(vid, sys.argv[3]))

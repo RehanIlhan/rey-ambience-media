@@ -74,7 +74,7 @@ class Rain:
         return ks
 
     def chunk(self, seconds: float) -> np.ndarray:
-        n = int(seconds * SR)
+        n = int(round(seconds * SR))
         rng, p = self.rng, self.p
         t = (self.t0 + np.arange(n)) / SR
 
