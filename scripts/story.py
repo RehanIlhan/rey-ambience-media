@@ -140,6 +140,15 @@ class Frames:
         frame = self.full_bg.copy()
         fg = cv2.resize(self.full_fg, None, fx=z, fy=z, interpolation=cv2.INTER_LINEAR)
         fh, fw = fg.shape[:2]
+        maxh = H - 160
+        if fh > maxh:  # tall painting: fit to height, centre on the blurred background
+            k = maxh / fh
+            fg = cv2.resize(fg, None, fx=k, fy=k, interpolation=cv2.INTER_AREA)
+            fh, fw = fg.shape[:2]
+            fw = min(fw, W); fg = fg[:, :fw]
+            y0 = max((H - fh) // 2 - 60, 0); x0 = (W - fw) // 2
+            frame[y0:y0 + fh, x0:x0 + fw] = fg
+            return frame
         x0 = (fw - W) // 2
         fg = fg[:, x0:x0 + W]
         y0 = (H - fh) // 2 - 60
