@@ -114,9 +114,10 @@ class Frames:
         fw = W
         fh = int(self.IH * fw / self.IW)
         self.full_fg = cv2.resize(img, (fw, fh), interpolation=cv2.INTER_AREA).astype(np.float32)
-        bg = cv2.resize(img, (int(self.IW * H / self.IH), H), interpolation=cv2.INTER_AREA)
-        x0 = (bg.shape[1] - W) // 2
-        bg = cv2.GaussianBlur(bg[:, x0:x0 + W], (0, 0), 40).astype(np.float32) * 0.35
+        k = max(H / self.IH, W / self.IW)  # cover the whole frame, also for tall paintings
+        bg = cv2.resize(img, (int(self.IW * k) + 1, int(self.IH * k) + 1), interpolation=cv2.INTER_AREA)
+        x0 = (bg.shape[1] - W) // 2; y0 = (bg.shape[0] - H) // 2
+        bg = cv2.GaussianBlur(bg[y0:y0 + H, x0:x0 + W], (0, 0), 40).astype(np.float32) * 0.35
         self.full_bg = bg
 
     def crop_scene(self, s, t):
