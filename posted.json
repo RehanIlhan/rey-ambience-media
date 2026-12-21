@@ -9,7 +9,8 @@
   "lavoisier": "z5NUYCgRgHA (public, API)",
   "the-harvesters-v2": "CftC5mLwXi4 (public, hook format, thumbnail)",
   "san-marco-rain": "32yctkvlQgI (public, thumbnail pending 429)",
-  "fortune-teller": "m89W-hInCjQ (public, 2026-12-21) thumbnail pending 429"
+  "fortune-teller": "m89W-hInCjQ (public, 2026-12-21) thumbnail pending 429",
+  "shin-ohashi-rain": "ZJgRHTQ23q4 (public, 2026-12-21) thumbnail pending 429"
  },
  "instagram": {
   "venice-rain-calm-01": "18122078645145020",
@@ -32,7 +33,9 @@
   "lavoisier": "scheduled 2026-12-23T16:30Z",
   "the-harvesters-v2": "cancelled 2026-12-20 (duplicate of the-harvesters)",
   "fortune-teller": "scheduled 2026-12-21T09:30Z",
-  "san-marco-rain": "scheduled 2026-12-25T09:30Z"
+  "san-marco-rain": "scheduled 2026-12-25T09:30Z",
+  "shin-ohashi-rain": "scheduled 2026-12-24T09:30Z",
+  "madame-x": "scheduled 2026-12-26T16:30Z"
  },
  "queue_note": "YouTube now goes through our own API (yt-upload.yml, public works, 100 uploads/day). Shorts in hook format first.",
  "youtube_long": {
@@ -41,5 +44,5 @@
   "2 paris pissarro": "neH4-MAMZko (public, 1h) THUMBNAIL MISSING - retry thumb-set pairs neH4-MAMZko=long:2 (429 rate limit on 2026-12-20)"
  },
  "youtube_long_status": "ACTIVE (channel verified 2026-12-20). Old failed ids Y9x8ow--aYU, -lMCgC0lMOE, a_nktkS6nmQ can be deleted in Studio.",
- "youtube_pending": "thumbnails pending (429): neH4-MAMZko=long:2 32yctkvlQgI=shorts/san-marco-rain.mp4 m89W-hInCjQ=stories/out/fortune-teller.mp4"
+ "youtube_pending": "madame-x: upload to YouTube 2026-12-22 (2/day cap reached 12-21). Thumbnails pending (429): neH4-MAMZko=long:2 32yctkvlQgI=shorts/san-marco-rain.mp4 m89W-hInCjQ=stories/out/fortune-teller.mp4 ZJgRHTQ23q4=shorts/shin-ohashi-rain.mp4"
 }
