@@ -15,7 +15,7 @@
      "text": "Everyone runs for cover on the bridge."},
     {"dur": 3.0, "cx": 0.225, "cy": 0.69, "h": 0.2, "zoom": [1.05, 1.0], "pan": [0.0, 0.0], "par": 0.02,
      "text": "Hats down, umbrellas low."},
-    {"dur": 3.2, "cx": 0.3, "cy": 0.5, "h": 0.22, "zoom": [1.0, 1.08], "pan": [0.03, 0.0], "par": 0.02,
+    {"dur": 3.2, "cx": 0.17, "cy": 0.5, "h": 0.17, "zoom": [1.0, 1.08], "pan": [0.03, 0.0], "par": 0.02,
      "text": "One man just keeps poling his raft."},
     {"dur": 3.4, "cx": 0.5, "cy": 0.45, "h": 0.5, "zoom": [1.0, 1.06], "pan": [0.0, -0.02], "par": 0.018,
      "text": "Thirty years later, Van Gogh painted his own copy."},
