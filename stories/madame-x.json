@@ -1,0 +1,27 @@
+{
+  "slug": "madame-x",
+  "series": "STORIES INSIDE THE OLD MASTERS",
+  "met_id": 12127,
+  "crop": [0.09, 0.035, 0.91, 0.965],
+  "title": "Madame X",
+  "credit": "John Singer Sargent, 1883–84 · The Met, CC0",
+  "voice": "bm_george",
+  "lang": "b",
+  "speed": 1.08,
+  "rain_preset": "rain_soft",
+  "hook": "One strap ruined his career.",
+  "scenes": [
+    {"cx": 0.34, "cy": 0.32, "h": 0.16, "zoom": [1.12, 1.0], "pan": [0.0, 0.0], "par": 0.02,
+     "text": "One fallen strap. That's all it took to ruin this painter in Paris."},
+    {"cx": 0.52, "cy": 0.19, "h": 0.17, "zoom": [1.0, 1.08], "pan": [0.0, 0.0], "par": 0.02,
+     "text": "She was one of the most talked-about beauties in Paris. He pursued her for months to pose."},
+    {"cx": 0.48, "cy": 0.45, "h": 0.55, "zoom": [1.0, 1.06], "pan": [0.0, -0.02], "par": 0.018,
+     "text": "In 1884 he showed her at the Salon, her right strap slipping off her shoulder."},
+    {"cx": 0.5, "cy": 0.33, "h": 0.3, "zoom": [1.0, 1.08], "pan": [0.0, 0.0], "par": 0.02,
+     "text": "Crowds laughed. Critics called it indecent. Her family was humiliated."},
+    {"cx": 0.34, "cy": 0.32, "h": 0.2, "zoom": [1.0, 1.1], "pan": [0.0, 0.0], "par": 0.02,
+     "text": "So he painted the strap back up. Too late. Within two years he moved to London."},
+    {"type": "full", "zoom": [1.0, 1.05],
+     "text": "Decades later he sold it to the Met and called it the best thing he had done. Follow for more."}
+  ]
+}
