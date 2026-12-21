@@ -35,7 +35,8 @@
   "fortune-teller": "scheduled 2026-12-21T09:30Z",
   "san-marco-rain": "cancelled 2026-12-21 (silent version; Rey: no silent Shorts anywhere)",
   "shin-ohashi-rain": "cancelled 2026-12-21 (silent version; Rey: no silent Shorts anywhere)",
-  "madame-x": "scheduled 2026-12-26T16:30Z"
+  "madame-x": "scheduled 2026-12-26T16:30Z",
+  "shin-ohashi": "scheduled 2026-12-24T09:30Z (narrated version)"
  },
  "queue_note": "YouTube now goes through our own API (yt-upload.yml, public works, 100 uploads/day). Shorts in hook format first.",
  "youtube_long": {
@@ -45,5 +46,5 @@
  },
  "youtube_long_status": "ACTIVE (channel verified 2026-12-20). Old failed ids Y9x8ow--aYU, -lMCgC0lMOE, a_nktkS6nmQ can be deleted in Studio.",
  "youtube_pending": "madame-x: upload to YouTube 2026-12-22 (2/day cap reached 12-21). Thumbnails pending (429): neH4-MAMZko=long:2 32yctkvlQgI=shorts/san-marco-rain.mp4 m89W-hInCjQ=stories/out/fortune-teller.mp4 ZJgRHTQ23q4=shorts/shin-ohashi-rain.mp4",
- "rule_shorts": "Rey 2026-12-21: NO silent/ambient (no narrator) videos on YouTube Shorts, Instagram or TikTok. Every Short has the narrator voice. Silent + on-screen text is only for 1-hour YouTube videos."
+ "rule_shorts": "Rey 2026-12-21: NO silent/ambient (no narrator) videos on YouTube Shorts, Instagram or TikTok. Every Short has the narrator voice. Silent + on-screen text is only for 1-hour YouTube videos. Already-published silent Shorts stay up (Rey 2026-12-21): compare their views with narrated ones and continue with whichever performs better. A/B exception: narrated shin-ohashi may go to YouTube next to silent shin-ohashi-rain (ZJgRHTQ23q4) for this comparison."
 }
