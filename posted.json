@@ -10,7 +10,9 @@
   "the-harvesters-v2": "CftC5mLwXi4 (public, hook format, thumbnail)",
   "san-marco-rain": "32yctkvlQgI (public, thumbnail pending 429)",
   "fortune-teller": "m89W-hInCjQ (public, 2026-12-21) thumbnail pending 429",
-  "shin-ohashi-rain": "ZJgRHTQ23q4 (public, 2026-12-21) thumbnail pending 429"
+  "shin-ohashi-rain": "ZJgRHTQ23q4 (public, 2026-12-21) thumbnail pending 429",
+  "madame-x": "B_waupVu_B8 (public, 2026-12-23, thumbnail set)",
+  "shin-ohashi": "Y0nIqZoN3sg (public, 2026-12-23, narrated A/B vs shin-ohashi-rain, thumbnail set)"
  },
  "instagram": {
   "venice-rain-calm-01": "18122078645145020",
@@ -20,7 +22,8 @@
   "aristotle-homer": "17922356169519157",
   "lavoisier": "18109595603544005 (verified 2026-12-20 09:02Z)",
   "the-harvesters-v2": "18501369754112131 (posted 2026-12-20 21:0xZ) DUPLICATE of the-harvesters, same painting",
-  "fortune-teller": "18053030156823800 (2026-12-21)"
+  "fortune-teller": "18053030156823800 (2026-12-21)",
+  "madame-x": "18134903824856889 (2026-12-23)"
  },
  "tiktok": {
   "venice-rain-calm-01": "posted",
@@ -30,7 +33,7 @@
   "death-of-socrates": "scheduled 2026-12-21T16:30Z",
   "venice-rain-v2": "scheduled 2026-12-20T09:30Z",
   "karasaki-night-rain": "cancelled 2026-12-21 (silent version; Rey: no silent Shorts anywhere)",
-  "lavoisier": "scheduled 2026-12-23T16:30Z",
+  "lavoisier": "7722537633645382930 (posted 2026-12-23T16:30Z)",
   "the-harvesters-v2": "cancelled 2026-12-20 (duplicate of the-harvesters)",
   "fortune-teller": "scheduled 2026-12-21T09:30Z",
   "san-marco-rain": "cancelled 2026-12-21 (silent version; Rey: no silent Shorts anywhere)",
@@ -45,6 +48,6 @@
   "2 paris pissarro": "neH4-MAMZko (public, 1h) THUMBNAIL MISSING - retry thumb-set pairs neH4-MAMZko=long:2 (429 rate limit on 2026-12-20)"
  },
  "youtube_long_status": "ACTIVE (channel verified 2026-12-20). Old failed ids Y9x8ow--aYU, -lMCgC0lMOE, a_nktkS6nmQ can be deleted in Studio.",
- "youtube_pending": "madame-x: upload to YouTube 2026-12-22 (2/day cap reached 12-21). Thumbnails pending (429): neH4-MAMZko=long:2 32yctkvlQgI=shorts/san-marco-rain.mp4 m89W-hInCjQ=stories/out/fortune-teller.mp4 ZJgRHTQ23q4=shorts/shin-ohashi-rain.mp4",
+ "youtube_pending": "Thumbnails pending (429): neH4-MAMZko=long:2 32yctkvlQgI=shorts/san-marco-rain.mp4 m89W-hInCjQ=stories/out/fortune-teller.mp4 ZJgRHTQ23q4=shorts/shin-ohashi-rain.mp4",
  "rule_shorts": "Rey 2026-12-21: NO silent/ambient (no narrator) videos on YouTube Shorts, Instagram or TikTok. Every Short has the narrator voice. Silent + on-screen text is only for 1-hour YouTube videos. Already-published silent Shorts stay up (Rey 2026-12-21): compare their views with narrated ones and continue with whichever performs better. A/B exception: narrated shin-ohashi may go to YouTube next to silent shin-ohashi-rain (ZJgRHTQ23q4) for this comparison."
 }
