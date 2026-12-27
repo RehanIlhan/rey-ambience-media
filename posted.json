@@ -38,7 +38,7 @@
   "fortune-teller": "scheduled 2026-12-21T09:30Z",
   "san-marco-rain": "cancelled 2026-12-21 (silent version; Rey: no silent Shorts anywhere)",
   "shin-ohashi-rain": "cancelled 2026-12-21 (silent version; Rey: no silent Shorts anywhere)",
-  "madame-x": "FAILED 2026-12-26 (vidIQ postId 017fb486-6597-4000-9720-58ecdae575ec, reason reached_active_user_cap = TikTok daily creator cap); NOT published, reschedule needed",
+  "madame-x": "scheduled 2026-12-28T16:30Z (vidIQ post 017fb486-6597-4000-9720-58ecdae575ec, publication 6e36fd5c). Failed 2026-12-26 and again 2026-12-27 20:06Z on reached_active_user_cap; Rey approved posting 2026-12-27, carried to next day per cap rule",
   "shin-ohashi": "7722800480610553108 (narrated version, posted 2026-12-24T09:30Z, https://www.tiktok.com/@raininoldmasters/video/7722800480610553108)"
  },
  "queue_note": "YouTube now goes through our own API (yt-upload.yml, public works, 100 uploads/day). Shorts in hook format first.",
