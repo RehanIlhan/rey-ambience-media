@@ -4,7 +4,7 @@
 platform: youtube | instagram | tiktok
 Exit 0 = OK to post, exit 1 = DUPLICATE (prints what it collides with).
 Same slug or same Met painting (met_id) on the same platform counts as a duplicate.
-Entries marked cancelled, deleted or FAILED/not published do not count.
+Entries whose status starts with cancelled, deleted or FAILED/not published do not count.
 Trailer exception (Rey, 2026-12-27): a story with "trailer_of" (a 30-45 s trailer cut for a
 25-30 min long video) only collides with the same slug, not with other Shorts of that painting.
 """
@@ -39,7 +39,7 @@ def main():
     trailer = bool(st.get(slug, {}).get("trailer_of"))
     hits = []
     for s, v in posted.items():
-        if re.search(r"cancel|deleted|FAILED|NOT published", str(v), re.I):
+        if re.match(r"\s*(cancel|deleted|FAILED|NOT published)", str(v), re.I):
             continue
         if s == slug or (not trailer and mine is not None and ids.get(s) == mine):
             hits.append(f"{s}: {v}")
