@@ -1,0 +1,104 @@
+{
+  "series": "STORIES INSIDE THE OLD MASTERS",
+  "met_id": 12127,
+  "crop": [
+    0.09,
+    0.035,
+    0.91,
+    0.965
+  ],
+  "title": "Madame X",
+  "credit": "John Singer Sargent, 1883–84 · The Met, public domain",
+  "voice": "bm_george",
+  "lang": "b",
+  "speed": 1.07,
+  "rain_preset": "rain_soft",
+  "trailer_of": "madame-x-long",
+  "slug": "madame-x-trailer-3",
+  "hook": "One strap. All Paris talking.",
+  "scenes": [
+    {
+      "cx": 0.34,
+      "cy": 0.32,
+      "h": 0.18,
+      "zoom": [
+        1.12,
+        1.0
+      ],
+      "pan": [
+        0.0,
+        0.0
+      ],
+      "par": 0.02,
+      "text": "All of Paris mocked this woman because of one strap."
+    },
+    {
+      "cx": 0.5,
+      "cy": 0.33,
+      "h": 0.42,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "pan": [
+        0.0,
+        0.0
+      ],
+      "par": 0.02,
+      "text": "In eighteen eighty four, at the Salon, her right strap hung off her shoulder."
+    },
+    {
+      "cx": 0.48,
+      "cy": 0.29,
+      "h": 0.26,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "pan": [
+        0.0,
+        0.0
+      ],
+      "par": 0.02,
+      "text": "Viewers called the portrait offensive and ugly. One said she looked decomposed."
+    },
+    {
+      "cx": 0.52,
+      "cy": 0.19,
+      "h": 0.2,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "pan": [
+        0.0,
+        0.0
+      ],
+      "par": 0.02,
+      "text": "She and her mother asked the painter to take it down. He refused."
+    },
+    {
+      "cx": 0.34,
+      "cy": 0.32,
+      "h": 0.18,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "pan": [
+        0.0,
+        0.0
+      ],
+      "par": 0.02,
+      "text": "Then, when the show closed, he painted the strap back up."
+    },
+    {
+      "type": "full",
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "text": "So why did he keep her picture for decades? The full story is on the channel."
+    }
+  ]
+}

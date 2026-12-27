@@ -1,0 +1,104 @@
+{
+  "series": "STORIES INSIDE THE OLD MASTERS",
+  "met_id": 12127,
+  "crop": [
+    0.09,
+    0.035,
+    0.91,
+    0.965
+  ],
+  "title": "Madame X",
+  "credit": "John Singer Sargent, 1883–84 · The Met, public domain",
+  "voice": "bm_george",
+  "lang": "b",
+  "speed": 1.07,
+  "rain_preset": "rain_soft",
+  "trailer_of": "madame-x-long",
+  "slug": "madame-x-trailer-2",
+  "hook": "X-rays caught him changing her.",
+  "scenes": [
+    {
+      "cx": 0.55,
+      "cy": 0.18,
+      "h": 0.16,
+      "zoom": [
+        1.12,
+        1.0
+      ],
+      "pan": [
+        0.0,
+        0.0
+      ],
+      "par": 0.02,
+      "text": "X-rays show this face was painted more than once."
+    },
+    {
+      "cx": 0.52,
+      "cy": 0.19,
+      "h": 0.2,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "pan": [
+        0.0,
+        0.0
+      ],
+      "par": 0.02,
+      "text": "Met conservators found her profile adjusted, and her ear moved a long way."
+    },
+    {
+      "cx": 0.3,
+      "cy": 0.45,
+      "h": 0.3,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "pan": [
+        0.0,
+        0.0
+      ],
+      "par": 0.02,
+      "text": "Her arms were moved too."
+    },
+    {
+      "cx": 0.78,
+      "cy": 0.14,
+      "h": 0.25,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "pan": [
+        0.0,
+        0.0
+      ],
+      "par": 0.02,
+      "text": "The background was blue and green. Then rose. Then the dark tone you see now."
+    },
+    {
+      "cx": 0.34,
+      "cy": 0.32,
+      "h": 0.18,
+      "zoom": [
+        1.0,
+        1.08
+      ],
+      "pan": [
+        0.0,
+        0.0
+      ],
+      "par": 0.02,
+      "text": "And the famous strap? At the Salon, it hung right off her shoulder."
+    },
+    {
+      "type": "full",
+      "zoom": [
+        1.0,
+        1.05
+      ],
+      "text": "Why did he keep changing her, for years? The full story is on the channel."
+    }
+  ]
+}
