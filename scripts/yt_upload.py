@@ -51,6 +51,9 @@ def upload(path, meta):
             "containsSyntheticMedia": bool(meta.get("synthetic", False)),
         },
     }
+    if meta.get("publish_at"):  # scheduled release: YouTube needs privacy private until then
+        resource["status"]["privacyStatus"] = "private"
+        resource["status"]["publishAt"] = meta["publish_at"]
     init = urllib.request.Request(
         UPLOAD_URL, json.dumps(resource).encode(), method="POST",
         headers={"Authorization": f"Bearer {tok}",
