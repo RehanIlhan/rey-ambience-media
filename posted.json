@@ -24,7 +24,9 @@
   "the-harvesters-v2": "18501369754112131 (posted 2026-12-20 21:0xZ) DUPLICATE of the-harvesters, same painting",
   "fortune-teller": "18053030156823800 (2026-12-21)",
   "madame-x": "18134903824856889 (2026-12-23)",
-  "madame-x-trailer-1": "17872434318675313 (Reel, 2026-12-30, trailer of madame-x-long)"
+  "madame-x-trailer-1": "17872434318675313 (Reel, 2026-12-30, trailer of madame-x-long)",
+  "madame-x-trailer-2": "scheduled 2026-12-31T16:30Z via vidIQ (post 0bb001ea), trailer of madame-x-long",
+  "madame-x-trailer-3": "scheduled 2027-01-01T16:30Z via vidIQ (post 196f1f17), trailer of madame-x-long"
  },
  "tiktok": {
   "venice-rain-calm-01": "posted",
@@ -41,7 +43,9 @@
   "shin-ohashi-rain": "cancelled 2026-12-21 (silent version; Rey: no silent Shorts anywhere)",
   "madame-x": "7724393180568882450 (posted 2026-12-28T16:31Z via vidIQ, https://www.tiktok.com/@raininoldmasters/video/7724393180568882450)",
   "shin-ohashi": "7722800480610553108 (narrated version, posted 2026-12-24T09:30Z, https://www.tiktok.com/@raininoldmasters/video/7722800480610553108)",
-  "madame-x-trailer-1": "posted 2026-12-30 ~09:50Z via Windsor (vidIQ free-plan cap), no post id returned, AI label on; trailer of madame-x-long"
+  "madame-x-trailer-1": "posted 2026-12-30 ~09:50Z via Windsor (vidIQ free-plan cap), no post id returned, AI label on; trailer of madame-x-long",
+  "madame-x-trailer-2": "scheduled 2026-12-31T16:30Z via vidIQ (post 0bb001ea, deferral on if cap), trailer of madame-x-long",
+  "madame-x-trailer-3": "scheduled 2027-01-01T16:30Z via vidIQ (post 196f1f17, deferral on if cap), trailer of madame-x-long"
  },
  "queue_note": "YouTube now goes through our own API (yt-upload.yml, public works, 100 uploads/day). Shorts in hook format first.",
  "youtube_long": {
