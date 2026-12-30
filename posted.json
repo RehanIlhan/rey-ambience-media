@@ -12,7 +12,10 @@
   "fortune-teller": "m89W-hInCjQ (public, 2026-12-21) thumbnail pending 429",
   "shin-ohashi-rain": "ZJgRHTQ23q4 (public, 2026-12-21) thumbnail pending 429",
   "madame-x": "B_waupVu_B8 (public, 2026-12-23, thumbnail set)",
-  "shin-ohashi": "Y0nIqZoN3sg (public, 2026-12-23, narrated A/B vs shin-ohashi-rain, thumbnail set)"
+  "shin-ohashi": "Y0nIqZoN3sg (public, 2026-12-23, narrated A/B vs shin-ohashi-rain, thumbnail set)",
+  "madame-x-trailer-1": "QjcoefR68xs (public, 2026-12-30, Windsor upload, custom thumbnail, captions burned in)",
+  "madame-x-trailer-2": "nZjfHEFkeX8 (private, publishAt 2026-12-31T16:30Z via yt-upload.yml, thumbnail set)",
+  "madame-x-trailer-3": "XvZN53yZBzQ (private, publishAt 2027-01-01T16:30Z via yt-upload.yml, thumbnail set)"
  },
  "instagram": {
   "venice-rain-calm-01": "18122078645145020",
@@ -51,7 +54,8 @@
  "youtube_long": {
   "0 venice canaletto": "x0soz60emrw (public, 1h, thumbnail)",
   "1 lake biwa hiroshige": "2A5eO7Sylh8 (public, 1h, thumbnail)",
-  "2 paris pissarro": "neH4-MAMZko (public, 1h) THUMBNAIL MISSING - retry thumb-set pairs neH4-MAMZko=long:2 (429 rate limit on 2026-12-20)"
+  "2 paris pissarro": "neH4-MAMZko (public, 1h) THUMBNAIL MISSING - retry thumb-set pairs neH4-MAMZko=long:2 (429 rate limit on 2026-12-20)",
+  "madame-x-long": "rPkXMcAhFWY (public, 2026-12-30, 26:04, English subtitles burned in, custom thumbnail via Windsor; long-form + trailers)"
  },
  "youtube_long_status": "ACTIVE (channel verified 2026-12-20). Old failed ids Y9x8ow--aYU, -lMCgC0lMOE, a_nktkS6nmQ can be deleted in Studio.",
  "youtube_pending": "Thumbnails pending (429): neH4-MAMZko=long:2 32yctkvlQgI=shorts/san-marco-rain.mp4 m89W-hInCjQ=stories/out/fortune-teller.mp4 ZJgRHTQ23q4=shorts/shin-ohashi-rain.mp4",
